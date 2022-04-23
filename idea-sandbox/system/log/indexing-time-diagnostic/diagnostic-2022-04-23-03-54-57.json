@@ -1,0 +1,157 @@
+{
+  "appInfo" : {
+    "build" : "202.6397.94",
+    "buildDate" : "Mon, 27 Jul 2020 18:40:11 +0800",
+    "productCode" : "IU",
+    "generated" : "Sat, 23 Apr 2022 03:54:57 +0800",
+    "os" : "macOS 10.15.7",
+    "runtime" : "JetBrains s.r.o. 11.0.7 11.0.7+10-b944.20"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 536870912,
+    "numberOfProcessors" : 8,
+    "maxNumberOfIndexingThreads" : 4,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "projectIndexingHistory" : {
+    "projectName" : "demo",
+    "numberOfFileProviders" : 1,
+    "totalNumberOfFiles" : 4,
+    "times" : {
+      "indexingTime" : "8 s 490 ms",
+      "scanFilesTime" : "8 s 119 ms",
+      "pushPropertiesTime" : "317 ms",
+      "indexExtensionsTime" : "< 1 ms",
+      "pushPropertiesStart" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "pushPropertiesEnd" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "scanFilesStart" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "scanFilesEnd" : "Sat, 23 Apr 2022 03:54:57 +0800",
+      "indexExtensionsStart" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "indexExtensionsEnd" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "indexingStart" : "Sat, 23 Apr 2022 03:54:49 +0800",
+      "indexingEnd" : "Sat, 23 Apr 2022 03:54:57 +0800"
+    },
+    "numberOfIndexingThreads" : 4,
+    "totalStatsPerFileType" : [ {
+      "fileType" : "JAVA",
+      "partOfTotalIndexingTime" : "55.5%",
+      "partOfTotalContentLoadingTime" : "47.3%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "532 B",
+      "indexingSpeed" : "9.22 MB/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "532 B",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "XML",
+      "partOfTotalIndexingTime" : "44.5%",
+      "partOfTotalContentLoadingTime" : "52.7%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "5.04 kB",
+      "indexingSpeed" : "108.69 MB/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "5.04 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "filetypes",
+      "partOfTotalIndexingTime" : "33.5%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "5.04 kB",
+      "indexingSpeed" : "144.31 MB/s"
+    }, {
+      "indexId" : "Stubs",
+      "partOfTotalIndexingTime" : "22.8%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "532 B",
+      "indexingSpeed" : "22.39 MB/s"
+    }, {
+      "indexId" : "HashFragmentIndex",
+      "partOfTotalIndexingTime" : "11.7%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "317 B",
+      "indexingSpeed" : "26.05 MB/s"
+    }, {
+      "indexId" : "FilenameIndex",
+      "partOfTotalIndexingTime" : "11.0%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "5.04 kB",
+      "indexingSpeed" : "440.34 MB/s"
+    }, {
+      "indexId" : "java.null.method.argument",
+      "partOfTotalIndexingTime" : "5.8%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "317 B",
+      "indexingSpeed" : "52.97 MB/s"
+    }, {
+      "indexId" : "java.fun.expression",
+      "partOfTotalIndexingTime" : "5.2%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "317 B",
+      "indexingSpeed" : "58.27 MB/s"
+    }, {
+      "indexId" : "java.cucumber.java8.step",
+      "partOfTotalIndexingTime" : "5.2%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "317 B",
+      "indexingSpeed" : "58.78 MB/s"
+    }, {
+      "indexId" : "java.binary.plus.expression",
+      "partOfTotalIndexingTime" : "4.8%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "317 B",
+      "indexingSpeed" : "63.95 MB/s"
+    } ],
+    "fileProviderStatistics" : [ {
+      "providerName" : "Module 'demo'",
+      "totalNumberOfFiles" : 4,
+      "totalIndexingTime" : "23 ms",
+      "statsPerFileType" : [ {
+        "fileType" : "JAVA",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "532 B",
+        "partOfTotalIndexingTime" : "55.5%",
+        "partOfTotalContentLoadingTime" : "47.3%"
+      }, {
+        "fileType" : "XML",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "5.04 kB",
+        "partOfTotalIndexingTime" : "44.5%",
+        "partOfTotalContentLoadingTime" : "52.7%"
+      } ],
+      "statsPerIndexer" : [ {
+        "indexId" : "filetypes",
+        "partOfTotalIndexingTime" : "33.5%"
+      }, {
+        "indexId" : "Stubs",
+        "partOfTotalIndexingTime" : "22.8%"
+      }, {
+        "indexId" : "HashFragmentIndex",
+        "partOfTotalIndexingTime" : "11.7%"
+      }, {
+        "indexId" : "FilenameIndex",
+        "partOfTotalIndexingTime" : "11.0%"
+      }, {
+        "indexId" : "java.null.method.argument",
+        "partOfTotalIndexingTime" : "5.8%"
+      }, {
+        "indexId" : "java.fun.expression",
+        "partOfTotalIndexingTime" : "5.2%"
+      }, {
+        "indexId" : "java.cucumber.java8.step",
+        "partOfTotalIndexingTime" : "5.2%"
+      }, {
+        "indexId" : "java.binary.plus.expression",
+        "partOfTotalIndexingTime" : "4.8%"
+      } ],
+      "fastIndexers" : [ ]
+    } ]
+  }
+}

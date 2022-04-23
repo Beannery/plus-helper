@@ -1,0 +1,18 @@
+<conversion>
+  <applied-converters>
+    <converter id="DockerRunConfigurationConverterProvider" />
+    <converter id="kotlin-non-jvm-source-roots" />
+    <converter id="junit-to-android-junit-configurations" />
+    <converter id="android-sdk-library" />
+    <converter id="android-module-to-java-module" />
+    <converter id="android-proguard-options" />
+  </applied-converters>
+  <project-files>
+    <file path="/Users/doudou/IdeaProjects/demo/demo.iml" timestamp="1650334875949" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/dataSources.xml" timestamp="1650334875995" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/dataSources.local.xml" timestamp="1650335673843" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/misc.xml" timestamp="1650334875986" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/modules.xml" timestamp="1650334876001" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/workspace.xml" timestamp="1650657238663" />
+  </project-files>
+</conversion>

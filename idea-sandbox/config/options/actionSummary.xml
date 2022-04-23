@@ -1,0 +1,51 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <data>
+      <entry key="$Undo">
+        <ActionSummary times="1" last="1650488403667" />
+      </entry>
+      <entry key="DatabaseView.AddActionGroupPopup">
+        <ActionSummary times="1" last="1650334806526" />
+      </entry>
+      <entry key="DatabaseView.PropertiesAction">
+        <ActionSummary times="3" last="1650335513063" />
+      </entry>
+      <entry key="DatabaseView.Refresh">
+        <ActionSummary times="6" last="1650335508564" />
+      </entry>
+      <entry key="EditorBackSpace">
+        <ActionSummary times="27" last="1650488400859" />
+      </entry>
+      <entry key="EditorCopy">
+        <ActionSummary times="2" last="1650555561631" />
+      </entry>
+      <entry key="EditorEnter">
+        <ActionSummary times="6" last="1650490572629" />
+      </entry>
+      <entry key="EditorLeft">
+        <ActionSummary times="10" last="1650334852876" />
+      </entry>
+      <entry key="EditorPaste">
+        <ActionSummary times="2" last="1650334836393" />
+      </entry>
+      <entry key="WelcomeScreen.CreateNewProject">
+        <ActionSummary times="2" last="1650334410850" />
+      </entry>
+      <entry key="WelcomeScreen.Settings">
+        <ActionSummary times="1" last="1650657824453" />
+      </entry>
+      <entry key="com.intellij.database.dataSource.LocalDataSourceManager$2">
+        <ActionSummary times="1" last="1650334811087" />
+      </entry>
+      <entry key="com.intellij.ide.ReopenProjectAction">
+        <ActionSummary times="1" last="1650337057090" />
+      </entry>
+      <entry key="com.intellij.openapi.wm.impl.ToolWindowHeader$HideAction">
+        <ActionSummary times="4" last="1650564197776" />
+      </entry>
+      <entry key="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$2">
+        <ActionSummary times="1" last="1650657821863" />
+      </entry>
+    </data>
+  </component>
+</application>

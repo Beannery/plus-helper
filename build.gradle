@@ -1,0 +1,74 @@
+plugins {
+    id 'java'
+    id 'org.jetbrains.intellij' version '0.6.3'
+    id 'com.github.johnrengelman.shadow' version '2.0.4'
+
+
+}
+
+group 'xdd.plugin'
+version '1.0'
+
+sourceCompatibility = 1.8
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compile group: 'mysql', name: 'mysql-connector-java', version: '5.1.47'
+    compile group: 'com.alibaba', name: 'fastjson', version: '1.2.54'
+    compile group: 'org.freemarker', name: 'freemarker', version: '2.3.28'
+    compile group: 'org.projectlombok', name: 'lombok', version: '1.18.6'
+    testCompile group: 'junit', name: 'junit', version: '4.12'
+
+}
+
+shadowJar {
+    dependencies {
+        include(dependency("mysql:mysql-connector-java:5.1.47:withDependencies"))
+        include(dependency("com.alibaba:fastjson:1.2.54:withDependencies"))
+        include(dependency("org.freemarker:freemarker:2.3.28:withDependencies"))
+        include(dependency("org.projectlombok:lombok:1.18.6:withDependencies"))
+        include(dependency("org.mybatis.generator:mybatis-generator-core:1.4.0:withDependencies"))
+        include(dependency("org.jetbrains.intellij.plugins:gradle-intellij-plugin:0.5.0-SNAPSHOT:withDependencies"))
+    }
+}
+
+// See https://github.com/JetBrains/gradle-intellij-plugin/
+intellij {
+    version '2020.2'
+    plugins 'java'
+    type = "IU"
+    setPlugins("java",
+            "IntelliLang",
+            "Spring",
+            "Kotlin",
+            "SpringBoot",
+            "DatabaseTools")
+    pluginName = "MybatisX"
+    sandboxDirectory = "${rootProject.rootDir}/idea-sandbox"
+
+    updateSinceUntilBuild = false
+
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+tasks.withType(Javadoc) {
+    options.encoding = 'UTF-8'
+}
+
+patchPluginXml {
+    changeNotes """
+      <![CDATA[
+      插件开发学习功能点<br>
+      <em>1. 工程搭建</em>
+      <em>2. 菜单读取</em>
+      <em>3. 获取配置</em>
+      <em>4. 回显页面</em>
+    ]]>"""
+}
+

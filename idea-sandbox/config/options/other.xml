@@ -1,0 +1,29 @@
+<application>
+  <component name="NodeJsLocalInterpreters">
+    <local-interpreter path="/usr/local/bin/node" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="ideAAType" value="Greyscale" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="SpringInitializr.service.url.history" value="" />
+    <property name="SpringInitializr.service.url.last" value="https://start.spring.io" />
+    <property name="UITheme.relaunch" value="true" />
+    <property name="build.toolwindow.Sync.selection.state" value="com.intellij.build.BuildTreeConsoleView" />
+    <property name="defaultJdkConfigured" value="true" />
+    <property name="evlsprt3.202" value="16" />
+    <property name="file.gist.reindex.count" value="7" />
+    <property name="ide.memory.adjusted" value="true" />
+    <property name="installed.kotlin.plugin.version" value="1.3.72-release-IJ2020.1-6" />
+    <property name="jdk.selected.JAVA_MODULE" value="1.8" />
+    <property name="lastSeenTip" value="neue-OverrideImplementMethods.html" />
+    <property name="lastTimeTipsWereShown" value="1650423862366" />
+    <property name="packagesearch.endpoint.url.fulltext" value="https://package-search.services.jetbrains.com/api/search/idea/fulltext" />
+    <property name="packagesearch.endpoint.url.suggest" value="https://package-search.services.jetbrains.com/api/search/idea/suggest" />
+    <property name="packagesearch.status.updated.ts" value="1650334783806" />
+    <property name="project.wizard.group" value="SpringInitializr" />
+    <property name="seenTips" value="neue-jump_to_colors_fonts.html,neue-FileStructurePopup.html,neue-DiagramShowDiff.html,neue-OverrideImplementMethods.html" />
+    <property name="tasks.pass.word.conversion.enforced" value="true" />
+    <property name="ts.lib.d.ts.version" value="3.9.5" />
+  </component>
+</application>

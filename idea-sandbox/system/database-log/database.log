@@ -1,0 +1,1759 @@
+-- 2022-04-19 10:21:09 [demo] [47.92.236.83] [session id: 935414108] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [unknown] [session id: 935414108] [statement id: 1974061782] 
+SELECT 'keep alive'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [unknown] [session id: 935414108] [statement id: 1974061782] finished - execution time: 48 ms
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [unknown] [session id: 935414108] [statement id: 1974061783] 
+show status like 'ssl_version'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [unknown] [session id: 935414108] [statement id: 1974061783] results received
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [unknown] [session id: 935414108] [statement id: 1974061783] finished - execution time: 92 ms, fetching time: 49 ms, total result sets count: 1
+-- 2022-04-19 10:21:10 [demo] [47.92.236.83] [session id: 935414108] disconnected
+-- 2022-04-19 10:21:13 [demo] [47.92.236.83] [session id: 935414109] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:13 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061784] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:13 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061784] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061784] finished - execution time: 59 ms, fetching time: 54 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061785] 
+select @@event_scheduler
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061785] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061785] finished - execution time: 35 ms, fetching time: 24 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061786] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061786] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061786] finished - execution time: 34 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061787] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061787] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061787] finished - execution time: 60 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061788] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061788] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061788] finished - execution time: 34 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061789] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061789] results received
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061789] finished - execution time: 63 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:14 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061790] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061790] results received
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061790] finished - execution time: 34 ms, fetching time: 8 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061791] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061791] results received
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061791] finished - execution time: 37 ms, fetching time: 7 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061792] 
+select collation_name, character_set_name,
+          is_default collate utf8_general_ci = 'Yes' as is_default
+        from information_schema.collations
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061792] results received
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061792] finished - execution time: 68 ms, fetching time: 44 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061793] 
+select grantee from information_schema.user_privileges group by grantee
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061793] results received
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061793] finished - execution time: 65 ms, fetching time: 34 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061794] 
+show grants for '''yshsl_dev'@'%'''
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061794] error - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061794] finished - execution time: 139 ms
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061795] 
+show grants
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061795] results received
+-- 2022-04-19 10:21:15 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061795] finished - execution time: 65 ms, fetching time: 33 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061796] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061796] results received
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061796] finished - execution time: 44 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061797] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061797] results received
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061797] finished - execution time: 40 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061798] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061798] results received
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061798] finished - execution time: 35 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061799] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061799] results received
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061799] finished - execution time: 35 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061800] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061800] results received
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061800] finished - execution time: 83 ms, fetching time: 38 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061801] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:16 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061801] results received
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061801] finished - execution time: 106 ms, fetching time: 157 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061802] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061802] results received
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061802] finished - execution time: 70 ms, fetching time: 34 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061803] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061803] results received
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061803] finished - execution time: 212 ms, fetching time: 35 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061804] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061804] results received
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061804] finished - execution time: 72 ms, fetching time: 35 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061805] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061805] results received
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061805] finished - execution time: 115 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:17 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061806] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061806] results received
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061806] finished - execution time: 97 ms, fetching time: 6 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061807] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061807] results received
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061807] finished - execution time: 99 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061808] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061808] results received
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061808] finished - execution time: 100 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061809] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061809] results received
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [introspection] [session id: 935414109] [statement id: 1974061809] finished - execution time: 97 ms, fetching time: 2 ms, total result sets count: 1
+-- 2022-04-19 10:21:18 [demo] [47.92.236.83] [session id: 935414109] disconnected
+-- 2022-04-19 10:30:35 [demo] [47.92.236.83] [session id: 1599058953] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:35 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980788] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:35 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980788] results received
+-- 2022-04-19 10:30:35 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980788] finished - execution time: 111 ms, fetching time: 85 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980789] 
+select @@event_scheduler
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980789] results received
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980789] finished - execution time: 56 ms, fetching time: 19 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980790] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980790] results received
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980790] finished - execution time: 53 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980791] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980791] results received
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980791] finished - execution time: 57 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980792] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980792] results received
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980792] finished - execution time: 53 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980793] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980793] results received
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980793] finished - execution time: 60 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:36 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980794] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980794] results received
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980794] finished - execution time: 52 ms, fetching time: 10 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980795] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980795] results received
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980795] finished - execution time: 54 ms, fetching time: 10 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980796] 
+select collation_name, character_set_name,
+          is_default collate utf8_general_ci = 'Yes' as is_default
+        from information_schema.collations
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980796] results received
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980796] finished - execution time: 116 ms, fetching time: 62 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980797] 
+select grantee from information_schema.user_privileges group by grantee
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980797] results received
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980797] finished - execution time: 98 ms, fetching time: 51 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:37 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980798] 
+show grants for '''yshsl_dev'@'%'''
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980798] error - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980798] finished - execution time: 158 ms
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980799] 
+show grants
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980799] results received
+-- 2022-04-19 10:30:38 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980799] finished - execution time: 103 ms, fetching time: 55 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980800] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980800] results received
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980800] finished - execution time: 51 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980801] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980801] results received
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980801] finished - execution time: 62 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980802] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980802] results received
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980802] finished - execution time: 54 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980803] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980803] results received
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980803] finished - execution time: 53 ms, fetching time: 6 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980804] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:39 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980804] results received
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980804] finished - execution time: 104 ms, fetching time: 61 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980805] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980805] results received
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980805] finished - execution time: 161 ms, fetching time: 187 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980806] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980806] results received
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980806] finished - execution time: 112 ms, fetching time: 56 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:40 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980807] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980807] results received
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980807] finished - execution time: 254 ms, fetching time: 52 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980808] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980808] results received
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980808] finished - execution time: 108 ms, fetching time: 54 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980809] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980809] results received
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980809] finished - execution time: 170 ms, fetching time: 5 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:41 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980810] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980810] results received
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980810] finished - execution time: 160 ms, fetching time: 6 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980811] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980811] results received
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980811] finished - execution time: 157 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980812] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980812] results received
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980812] finished - execution time: 154 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980813] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980813] results received
+-- 2022-04-19 10:30:42 [demo] [47.92.236.83] [introspection] [session id: 1599058953] [statement id: 1056980813] finished - execution time: 164 ms, fetching time: 1 ms, total result sets count: 1
+-- 2022-04-19 10:30:43 [demo] [47.92.236.83] [session id: 1599058953] disconnected
+-- 2022-04-19 10:30:49 [demo] [47.92.236.83] [session id: 1599058954] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:49 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980814] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:49 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980814] results received
+-- 2022-04-19 10:30:49 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980814] finished - execution time: 45 ms, fetching time: 44 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:49 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980815] 
+select @@event_scheduler
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980815] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980815] finished - execution time: 46 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980816] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980816] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980816] finished - execution time: 43 ms, fetching time: 8 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980817] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980817] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980817] finished - execution time: 51 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980818] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980818] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980818] finished - execution time: 43 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980819] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980819] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980819] finished - execution time: 50 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980820] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980820] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980820] finished - execution time: 44 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980821] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980821] results received
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980821] finished - execution time: 44 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:50 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980822] 
+select collation_name, character_set_name,
+          is_default collate utf8_general_ci = 'Yes' as is_default
+        from information_schema.collations
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980822] results received
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980822] finished - execution time: 85 ms, fetching time: 45 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980823] 
+select grantee from information_schema.user_privileges group by grantee
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980823] results received
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980823] finished - execution time: 86 ms, fetching time: 43 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980824] 
+show grants for '''yshsl_dev'@'%'''
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980824] error - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980824] finished - execution time: 85 ms
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980825] 
+show grants
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980825] results received
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980825] finished - execution time: 84 ms, fetching time: 44 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980826] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980826] results received
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980826] finished - execution time: 42 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980827] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980827] results received
+-- 2022-04-19 10:30:51 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980827] finished - execution time: 47 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980828] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980828] results received
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980828] finished - execution time: 43 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980829] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980829] results received
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980829] finished - execution time: 45 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980830] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980830] results received
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980830] finished - execution time: 87 ms, fetching time: 46 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980831] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980831] results received
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980831] finished - execution time: 135 ms, fetching time: 119 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980832] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:52 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980832] results received
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980832] finished - execution time: 96 ms, fetching time: 48 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980833] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980833] results received
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980833] finished - execution time: 239 ms, fetching time: 48 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980834] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980834] results received
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980834] finished - execution time: 91 ms, fetching time: 45 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980835] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980835] results received
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980835] finished - execution time: 140 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:53 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980836] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980836] results received
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980836] finished - execution time: 125 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980837] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980837] results received
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980837] finished - execution time: 129 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980838] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980838] results received
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980838] finished - execution time: 135 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980839] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980839] results received
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [introspection] [session id: 1599058954] [statement id: 1056980839] finished - execution time: 128 ms, fetching time: 2 ms, total result sets count: 1
+-- 2022-04-19 10:30:54 [demo] [47.92.236.83] [session id: 1599058954] disconnected
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [session id: 1599058955] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [unknown] [session id: 1599058955] [statement id: 1056980840] 
+SELECT 'keep alive'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [unknown] [session id: 1599058955] [statement id: 1056980840] finished - execution time: 42 ms
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [unknown] [session id: 1599058955] [statement id: 1056980841] 
+show status like 'ssl_version'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [unknown] [session id: 1599058955] [statement id: 1056980841] results received
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [unknown] [session id: 1599058955] [statement id: 1056980841] finished - execution time: 59 ms, fetching time: 47 ms, total result sets count: 1
+-- 2022-04-19 10:31:09 [demo] [47.92.236.83] [session id: 1599058955] disconnected
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [session id: 1599058956] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980842] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980842] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980842] finished - execution time: 30 ms, fetching time: 35 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980843] 
+select @@event_scheduler
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980843] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980843] finished - execution time: 33 ms, fetching time: 5 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980844] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980844] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980844] finished - execution time: 32 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980845] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980845] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980845] finished - execution time: 36 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980846] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980846] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980846] finished - execution time: 32 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980847] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980847] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980847] finished - execution time: 38 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980848] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980848] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980848] finished - execution time: 32 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980849] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980849] results received
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980849] finished - execution time: 33 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:49 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980850] 
+select collation_name, character_set_name,
+          is_default collate utf8_general_ci = 'Yes' as is_default
+        from information_schema.collations
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980850] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980850] finished - execution time: 63 ms, fetching time: 34 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980851] 
+select grantee from information_schema.user_privileges group by grantee
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980851] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980851] finished - execution time: 63 ms, fetching time: 31 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980852] 
+show grants for '''yshsl_dev'@'%'''
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980852] error - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980852] finished - execution time: 63 ms
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980853] 
+show grants
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980853] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980853] finished - execution time: 62 ms, fetching time: 31 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980854] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980854] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980854] finished - execution time: 32 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980855] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980855] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980855] finished - execution time: 36 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980856] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980856] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980856] finished - execution time: 35 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980857] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980857] results received
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980857] finished - execution time: 33 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:50 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980858] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980858] results received
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980858] finished - execution time: 70 ms, fetching time: 35 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980859] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980859] results received
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980859] finished - execution time: 101 ms, fetching time: 76 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980860] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980860] results received
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980860] finished - execution time: 67 ms, fetching time: 33 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980861] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980861] results received
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980861] finished - execution time: 214 ms, fetching time: 33 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980862] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980862] results received
+-- 2022-04-19 10:31:51 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980862] finished - execution time: 67 ms, fetching time: 33 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980863] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980863] results received
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980863] finished - execution time: 111 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980864] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980864] results received
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980864] finished - execution time: 96 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980865] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980865] results received
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980865] finished - execution time: 94 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980866] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980866] results received
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980866] finished - execution time: 98 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980867] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980867] results received
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [introspection] [session id: 1599058956] [statement id: 1056980867] finished - execution time: 105 ms, fetching time: 1 ms, total result sets count: 1
+-- 2022-04-19 10:31:52 [demo] [47.92.236.83] [session id: 1599058956] disconnected
+-- 2022-04-19 10:34:13 [demo] [47.92.236.83] [session id: 505688732] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [unknown] [session id: 505688732] [statement id: 194155742] 
+SELECT 'keep alive'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [unknown] [session id: 505688732] [statement id: 194155742] finished - execution time: 34 ms
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [unknown] [session id: 505688732] [statement id: 194155743] 
+show status like 'ssl_version'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [unknown] [session id: 505688732] [statement id: 194155743] results received
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [unknown] [session id: 505688732] [statement id: 194155743] finished - execution time: 66 ms, fetching time: 38 ms, total result sets count: 1
+-- 2022-04-19 10:34:14 [demo] [47.92.236.83] [session id: 505688732] disconnected
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [session id: 505688733] connected
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155744] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155744] results received
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155744] finished - execution time: 59 ms, fetching time: 61 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155745] 
+select @@event_scheduler
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155745] results received
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155745] finished - execution time: 44 ms, fetching time: 16 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155746] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155746] results received
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155746] finished - execution time: 46 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155747] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155747] results received
+-- 2022-04-19 10:34:34 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155747] finished - execution time: 49 ms, fetching time: 5 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155748] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155748] results received
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155748] finished - execution time: 44 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155749] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155749] results received
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155749] finished - execution time: 53 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155750] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155750] results received
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155750] finished - execution time: 42 ms, fetching time: 6 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155751] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155751] results received
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155751] finished - execution time: 48 ms, fetching time: 11 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155752] 
+select collation_name, character_set_name,
+          is_default collate utf8_general_ci = 'Yes' as is_default
+        from information_schema.collations
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155752] results received
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155752] finished - execution time: 88 ms, fetching time: 54 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155753] 
+select grantee from information_schema.user_privileges group by grantee
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:35 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155753] results received
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155753] finished - execution time: 83 ms, fetching time: 41 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155754] 
+show grants for '''yshsl_dev'@'%'''
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155754] error - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155754] finished - execution time: 159 ms
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] warning - [42000][1141] There is no such grant defined for user ''yshsl_dev' on host '%''
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155755] 
+show grants
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155755] results received
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155755] finished - execution time: 84 ms, fetching time: 43 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155756] 
+select @@default_storage_engine, @@default_tmp_storage_engine
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155756] results received
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155756] finished - execution time: 42 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155757] 
+select table_name from information_schema.tables
+        where table_schema collate utf8_general_ci = 'information_schema'
+          and table_name collate utf8_general_ci = 'parameters'
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155757] results received
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155757] finished - execution time: 51 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155758] 
+select @@GLOBAL.lower_case_table_names
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155758] results received
+-- 2022-04-19 10:34:36 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155758] finished - execution time: 43 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155759] 
+select schema_name, default_collation_name
+        from information_schema.schemata
+        order by if(schema() = schema_name, 1, 2), schema_name
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155759] results received
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155759] finished - execution time: 44 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155760] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155760] results received
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155760] finished - execution time: 89 ms, fetching time: 50 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155761] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155761] results received
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155761] finished - execution time: 134 ms, fetching time: 120 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155762] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155762] results received
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155762] finished - execution time: 86 ms, fetching time: 42 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:37 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155763] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155763] results received
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155763] finished - execution time: 240 ms, fetching time: 45 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155764] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155764] results received
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155764] finished - execution time: 91 ms, fetching time: 41 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155765] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155765] results received
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155765] finished - execution time: 141 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155766] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155766] results received
+-- 2022-04-19 10:34:38 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155766] finished - execution time: 124 ms, fetching time: 7 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155767] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155767] results received
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155767] finished - execution time: 129 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155768] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155768] results received
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155768] finished - execution time: 129 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155769] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155769] results received
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155769] finished - execution time: 133 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155770] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155770] results received
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155770] finished - execution time: 127 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:39 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155771] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155771] results received
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155771] finished - execution time: 128 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155772] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155772] results received
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155772] finished - execution time: 125 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155773] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155773] results received
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155773] finished - execution time: 270 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155774] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155774] results received
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155774] finished - execution time: 130 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:40 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155775] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155775] results received
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155775] finished - execution time: 144 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155776] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155776] results received
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155776] finished - execution time: 132 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155777] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155777] results received
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155777] finished - execution time: 129 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155778] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155778] results received
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155778] finished - execution time: 127 ms, fetching time: 4 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155779] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155779] results received
+-- 2022-04-19 10:34:41 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155779] finished - execution time: 123 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155780] 
+select table_name, table_type, table_comment, engine, table_collation
+        from information_schema.tables
+        where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155780] results received
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155780] finished - execution time: 88 ms, fetching time: 45 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155781] 
+select
+        ordinal_position,
+        column_name,
+        column_type,
+        column_default,
+        generation_expression,
+        table_name,
+        column_comment,
+        is_nullable,
+        extra,
+        collation_name
+      from information_schema.columns
+      where table_schema = ?
+      order by table_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155781] results received
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155781] finished - execution time: 94 ms, fetching time: 49 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155782] 
+select
+          table_name,
+          index_name,
+          index_comment,
+          index_type,
+          non_unique,
+          column_name,
+          collation,
+          null expression
+        from information_schema.statistics
+        where table_schema = ? and
+              index_schema = ? and
+              index_name collate utf8_general_ci <> 'PRIMARY'
+        order by
+          index_schema,
+          table_name,
+          index_name,
+          seq_in_index
+        
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155782] results received
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155782] finished - execution time: 83 ms, fetching time: 42 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155783] 
+select
+        c.constraint_name,
+        c.table_name,
+        c.constraint_type,
+        r.match_option,
+        r.update_rule,
+        r.delete_rule
+      from information_schema.table_constraints c
+        left join information_schema.referential_constraints r on
+            r.constraint_schema   = c.constraint_schema
+        and r.constraint_name     = c.constraint_name
+      where c.table_schema = ?
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155783] results received
+-- 2022-04-19 10:34:42 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155783] finished - execution time: 211 ms, fetching time: 42 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155784] 
+select
+        constraint_name,
+        table_name,
+        column_name,
+        referenced_table_schema,
+        referenced_table_name,
+        referenced_column_name
+      from information_schema.key_column_usage
+      where table_schema = ?
+      order by
+          table_name
+        , constraint_name
+        , ordinal_position
+    
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155784] results received
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155784] finished - execution time: 86 ms, fetching time: 46 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155785] 
+select
+          trigger_name,
+          event_object_table,
+          event_manipulation,
+          action_timing,
+          definer
+        from information_schema.triggers
+        where trigger_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155785] results received
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155785] finished - execution time: 136 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155786] 
+select
+          event_name,
+          event_comment,
+          definer,
+          event_type = 'RECURRING' recurring,
+          interval_value,
+          interval_field,
+          cast(coalesce(starts, execute_at) as char) starts,
+          cast(ends as char) ends,
+          status,
+          on_completion = 'PRESERVE' preserve,
+          last_executed
+        from information_schema.events
+        where event_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155786] results received
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155786] finished - execution time: 124 ms, fetching time: 3 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155787] 
+select
+          routine_name,
+          routine_type,
+          routine_definition,
+          routine_comment,
+          dtd_identifier,
+          definer
+        from information_schema.routines
+        where routine_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155787] results received
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155787] finished - execution time: 128 ms, fetching time: 1 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:43 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155788] 
+select specific_name,
+        ordinal_position,
+        parameter_name,
+        parameter_mode,
+        dtd_identifier
+      from information_schema.parameters
+      where specific_schema = ? and ordinal_position > 0
+      order by specific_name, ordinal_position
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155788] results received
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155788] finished - execution time: 128 ms, fetching time: 2 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155789] 
+select table_name, view_definition, definer
+      from information_schema.views
+      where table_schema = ?
+      
+-- ] --------------------------------------------------
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155789] results received
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [introspection] [session id: 505688733] [statement id: 194155789] finished - execution time: 124 ms, fetching time: 1 ms, total result sets count: 1
+-- 2022-04-19 10:34:44 [demo] [47.92.236.83] [session id: 505688733] disconnected
+-- 2022-04-21 05:25:31 [demo] [47.92.236.83] [session id: 695495623] connected
+-- [ --------------------------------------------------
+-- 2022-04-21 05:25:31 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296806] 
+use cloudcity_ipark
+-- ] --------------------------------------------------
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296806] finished - execution time: 80 ms
+-- [ --------------------------------------------------
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296807] 
+select database()
+-- ] --------------------------------------------------
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296807] results received
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296807] finished - execution time: 81 ms, fetching time: 60 ms, total result sets count: 1
+-- [ --------------------------------------------------
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296808] 
+SELECT t.*
+FROM cloudcity_ipark.base_project t
+LIMIT 501
+-- ] --------------------------------------------------
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296808] results received
+-- 2022-04-21 05:25:32 [demo] [47.92.236.83] [data editor: base_project] [session id: 695495623] [statement id: 1420296808] finished - execution time: 160 ms, fetching time: 232 ms, total result sets count: 1
+-- 2022-04-21 05:25:36 [demo] [47.92.236.83] [session id: 695495623] disconnected
