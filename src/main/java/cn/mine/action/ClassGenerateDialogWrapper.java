@@ -1,7 +1,7 @@
 package cn.mine.action;
 
 import cn.mine.*;
-import cn.mine.TemplatesSettings;
+import cn.mine.PlusTemplatesSettings;
 import cn.mine.JsonUtil;
 import cn.mine.ui.TablePreviewUI;
 import com.intellij.openapi.project.Project;
@@ -39,7 +39,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
     private Project project;
     protected ClassGenerateDialogWrapper(@Nullable Project project) {
         super(project);
-        this.setTitle("买白菜丝");
+        this.setTitle("GenerateCode");
         setOKButtonText("OK");
         setCancelButtonText("Cancel");
         List<JPanel> list = new ArrayList<>();
@@ -75,9 +75,9 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             return;
         }
 
-        TemplatesSettings templatesSettings = TemplatesSettings.getInstance(project);
+        PlusTemplatesSettings plusTemplatesSettings = PlusTemplatesSettings.getInstance(project);
         GenerateConfig generateConfig = determineGenerateConfig(pathInfo);
-        templatesSettings.setGenerateConfigs(generateConfig);
+        plusTemplatesSettings.setGenerateConfigs(generateConfig);
         System.err.println("配置信息:"+ JsonUtil.obj2Json(generateConfig));
         generateConfig.setiEntityPath(modelDTO.getGenerateConfig().getiEntityPath());
         generateConfig.setBaseServicePath(modelDTO.getGenerateConfig().getBaseServicePath());
@@ -131,7 +131,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
 
     public void fillData(Project project, ModelDTO modelDTO) {
         this.project = project;
-        this.setTitle("买白菜丝-"+modelDTO.getTable().getTableName());
+        this.setTitle("Generate Code For ["+modelDTO.getTable().getTableName()+"]");
         List<ColumnDTO> tableColumnList = modelDTO.getTable().getTableColumnList();
         tablePreviewUI.fillDataNew(project, tableColumnList, modelDTO.getGenerateConfig());
         this.modelDTO=modelDTO;

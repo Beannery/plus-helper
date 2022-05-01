@@ -1,6 +1,5 @@
 package cn.mine;
 
-import lombok.Data;
 
 import java.util.List;
 
@@ -10,7 +9,6 @@ import java.util.List;
  * @author : XDD
  * @date : 2022-04-19 14:12
  */
-@Data
 public class TableDTO {
 
     /**

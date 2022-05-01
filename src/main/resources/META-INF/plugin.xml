@@ -1,43 +1,31 @@
 <idea-plugin>
-    <id>cn.bugstack.guide.idea.plugin.guide-idea-plugin-orm</id>
-    <name>买白菜丝</name>
-    <vendor email="1205628820@qq.com"></vendor>
+    <id>xdd-idea-plugin-plus-helper</id>
+    <name>Plus-Helper</name>
+    <vendor email="1205628820@qq.com" url="http://www.lootom-ai.com"/>
 
     <description><![CDATA[
-     白菜丝工具箱<br>
-      <em>1.一键生成Entity</em>
-      <em>1.一键生成Mapper</em>
-      <em>2.一键生成Service</em>]]>
+      <h3>Built to simplify development for MP</H3>
+      Just design the table, you can generate common CRUD of the table<br>
+      <h5><em>Author:XDD Of HuaSheng</em><h5>
+      ]]>
     </description>
-
-    <!-- please see http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/plugin_compatibility.html
-         on how to target different products -->
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.database</depends>
-    <depends optional="true" config-file="spring.xml">com.intellij.spring</depends>
     <!-- support aliases -->
-    <depends optional="true" config-file="spring-boot.xml">com.intellij.spring.boot</depends>
-    <depends optional="true" config-file="withKotlin.xml">org.jetbrains.kotlin</depends>
-    <extensions defaultExtensionNs="com.intellij">
-        <!-- Add your extensions here -->
-        <projectService serviceImplementation="cn.mine.DataSetting"/>
-    </extensions>
+    <idea-version since-build="202.0"/>
     <actions>
         <!-- Add your actions here -->
         <action id="aaamyBatisToolHelper" class="cn.mine.action.MybatisGeneratorMainAction"
-                text="白菜丝" description="Buy baiCai si" icon="/icons/logo.png">
+                text="MakeCode" description="Plus-helper" icon="/icons/logo.png">
             <add-to-group group-id="DatabaseViewPopupMenu" anchor="first"/>
         </action>
 
     </actions>
 
-
     <extensions defaultExtensionNs="com.intellij">
         <projectService id="maicaisi.TemplatesSettings"
-                        serviceImplementation="cn.mine.TemplatesSettings"/>
+                        serviceImplementation="cn.mine.PlusTemplatesSettings"/>
         <!-- 应用服务, 必须放在主文件,否则 XmlAndMapperIconProvider 会加载不到-->
-        <applicationService id="aaamaicaisi.MybatisSetting"
-                            serviceImplementation="cn.mine.MybatisXYSettings"/>
     </extensions>
 
 </idea-plugin>

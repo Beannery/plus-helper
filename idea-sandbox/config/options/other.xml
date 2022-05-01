@@ -6,6 +6,7 @@
     <option name="ideAAType" value="Greyscale" />
   </component>
   <component name="PropertiesComponent">
+    <property name="PluginConfigurable.selectionTab" value="1" />
     <property name="SpringInitializr.service.url.history" value="" />
     <property name="SpringInitializr.service.url.last" value="https://start.spring.io" />
     <property name="UITheme.relaunch" value="true" />
@@ -20,7 +21,7 @@
     <property name="lastTimeTipsWereShown" value="1650423862366" />
     <property name="packagesearch.endpoint.url.fulltext" value="https://package-search.services.jetbrains.com/api/search/idea/fulltext" />
     <property name="packagesearch.endpoint.url.suggest" value="https://package-search.services.jetbrains.com/api/search/idea/suggest" />
-    <property name="packagesearch.status.updated.ts" value="1650334783806" />
+    <property name="packagesearch.status.updated.ts" value="1650959438243" />
     <property name="project.wizard.group" value="SpringInitializr" />
     <property name="seenTips" value="neue-jump_to_colors_fonts.html,neue-FileStructurePopup.html,neue-DiagramShowDiff.html,neue-OverrideImplementMethods.html" />
     <property name="tasks.pass.word.conversion.enforced" value="true" />

@@ -4,9 +4,12 @@ import cn.mine.ColumnDTO;
 import cn.mine.PathInfo;
 import cn.mine.GenerateConfig;
 import cn.mine.FileChooserComponent;
-import cn.mine.TemplatesSettings;
+import cn.mine.PlusTemplatesSettings;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;
+import com.intellij.psi.PsiFile;
+import com.intellij.psi.search.FilenameIndex;
+import com.intellij.psi.search.GlobalSearchScope;
 import com.intellij.ui.ToolbarDecorator;
 import com.intellij.ui.table.TableView;
 import com.intellij.uiDesigner.core.GridConstraints;
@@ -43,11 +46,11 @@ public class TablePreviewUI {
     private JCheckBox  createController;
 
     ListTableModel<ColumnDTO> model = new ListTableModel<>(
-            new MybaitsxTableColumnInfo("实体字段", false),
-            new MybaitsxTableColumnInfo("数据类型", false),
-            new MybaitsxTableColumnInfo("数据库字段", false),
-            new MybaitsxTableColumnInfo("字段类型", false),
-            new MybaitsxTableColumnInfo("注释", false)
+            new MybaitsxTableColumnInfo("javaPropertyName", false),
+            new MybaitsxTableColumnInfo("javaType", false),
+            new MybaitsxTableColumnInfo("column", false),
+            new MybaitsxTableColumnInfo("columnType", false),
+            new MybaitsxTableColumnInfo("comment", false)
     );
 
     public TablePreviewUI() {
@@ -64,7 +67,6 @@ public class TablePreviewUI {
                 gridConstraints);
     }
 
-
     public PathInfo buildDomainInfo() {
         PathInfo pathInfo = new PathInfo();
         pathInfo.setEntityPath(entityPath.getText());
@@ -74,13 +76,15 @@ public class TablePreviewUI {
         pathInfo.setCreateController(createController.isSelected());
         String apiPrefixValue = apiPrefix.getText();
         System.err.println("apiPrefixValue:"+apiPrefixValue);
-        pathInfo.setApiPrefix(apiPrefixValue);
         if (!apiPrefixValue.endsWith("/")) {
-            pathInfo.setApiPrefix(apiPrefixValue + "/");
+            System.err.println("不以斜杠结尾");
+            apiPrefixValue=apiPrefixValue + "/";
         }
         if (!apiPrefixValue.startsWith("/")) {
-            pathInfo.setApiPrefix("/" + apiPrefixValue);
+            System.err.println("不以斜杠开头");
+            apiPrefixValue="/"+apiPrefixValue;
         }
+        pathInfo.setApiPrefix(apiPrefixValue);
         return pathInfo;
 
     }
@@ -97,15 +101,15 @@ public class TablePreviewUI {
     }
 
     public void refreshGenerateConfig(Project project) {
-        TemplatesSettings templatesSettings = TemplatesSettings.getInstance(project);
-        GenerateConfig generateConfig = templatesSettings.getGenerateConfigs();
+        PlusTemplatesSettings plusTemplatesSettings = PlusTemplatesSettings.getInstance(project);
+        GenerateConfig generateConfig = plusTemplatesSettings.getGenerateConfigs();
         generateConfig.setApiPrefix(apiPrefix.getText());
         generateConfig.setEntityPath(entityPath.getText());
         generateConfig.setMapperPath(mapperPath.getText());
         generateConfig.setServicePath(servicePath.getText());
         generateConfig.setControllerPath(controllerPath.getText());
         generateConfig.setCreateController(createController.isSelected());
-        templatesSettings.setGenerateConfigs(generateConfig);
+        plusTemplatesSettings.setGenerateConfigs(generateConfig);
     }
 
 
@@ -146,15 +150,15 @@ public class TablePreviewUI {
         @Override
         public String valueOf(ColumnDTO item) {
             String value = null;
-            if (getName().equals("实体字段")) {
+            if (getName().equals("javaPropertyName")) {
                 value = item.getFieldName();
-            } else if (getName().equals("数据类型")) {
+            } else if (getName().equals("javaType")) {
                 value = item.getJavaType();
-            } else if (getName().equals("数据库字段")) {
+            } else if (getName().equals("column")) {
                 value = item.getColumnName();
-            } else if (getName().equals("字段类型")) {
+            } else if (getName().equals("columnType")) {
                 value = item.getTypeName();
-            } else if (getName().equals("注释")) {
+            } else if (getName().equals("comment")) {
                 value = item.getComment();
             }
             return value;
@@ -168,8 +172,8 @@ public class TablePreviewUI {
             @Override
             public void mouseClicked(MouseEvent e) {
                 FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getBaseDir();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir, baseDir);
+                VirtualFile workspaceFile = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", workspaceFile);
                 if (null != virtualFile) {
                     controllerPath.setText(virtualFile.getPath());
                     refreshGenerateConfig(project);
@@ -212,8 +216,8 @@ public class TablePreviewUI {
             @Override
             public void mouseClicked(MouseEvent e) {
                 FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getBaseDir();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir, baseDir);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
                 if (null != virtualFile) {
                     entityPath.setText(virtualFile.getPath());
                     refreshGenerateConfig(project);
@@ -226,8 +230,8 @@ public class TablePreviewUI {
             @Override
             public void mouseClicked(MouseEvent e) {
                 FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getBaseDir();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir, baseDir);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
                 if (null != virtualFile) {
                     mapperPath.setText(virtualFile.getPath());
                     refreshGenerateConfig(project);
@@ -240,8 +244,8 @@ public class TablePreviewUI {
             @Override
             public void mouseClicked(MouseEvent e) {
                 FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getBaseDir();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir, baseDir);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
                 if (null != virtualFile) {
                     servicePath.setText(virtualFile.getPath());
                     refreshGenerateConfig(project);

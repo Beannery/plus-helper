@@ -3,7 +3,7 @@ package cn.mine.action;
 
 import cn.mine.*;
 import cn.mine.GenerateConfig;
-import cn.mine.TemplatesSettings;
+import cn.mine.PlusTemplatesSettings;
 import cn.mine.JsonUtil;
 import cn.mine.PluginExistsUtils;
 import com.intellij.database.model.*;
@@ -52,7 +52,7 @@ public class MybatisGeneratorMainAction extends AnAction {
             return;
         }
 
-        GenerateConfig generateConfig = TemplatesSettings.getInstance(project).getGenerateConfigs();
+        GenerateConfig generateConfig = PlusTemplatesSettings.getInstance(project).getGenerateConfigs();
         System.err.println(JsonUtil.obj2Json("generateConfig>>>"+JsonUtil.obj2Json(generateConfig)));
         PsiFile[] baseServiceImplFilesByName = FilenameIndex.getFilesByName(project, "BaseServiceImpl.java", GlobalSearchScope.allScope(project));
         if(baseServiceImplFilesByName.length>0){

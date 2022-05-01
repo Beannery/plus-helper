@@ -8,11 +8,12 @@
     <converter id="android-proguard-options" />
   </applied-converters>
   <project-files>
-    <file path="/Users/doudou/IdeaProjects/demo/demo.iml" timestamp="1650334875949" />
+    <file path="/Users/doudou/IdeaProjects/demo/demo.iml" timestamp="1651395173854" />
     <file path="/Users/doudou/IdeaProjects/demo/.idea/dataSources.xml" timestamp="1650334875995" />
     <file path="/Users/doudou/IdeaProjects/demo/.idea/dataSources.local.xml" timestamp="1650335673843" />
     <file path="/Users/doudou/IdeaProjects/demo/.idea/misc.xml" timestamp="1650334875986" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/uiDesigner.xml" timestamp="1651396798190" />
     <file path="/Users/doudou/IdeaProjects/demo/.idea/modules.xml" timestamp="1650334876001" />
-    <file path="/Users/doudou/IdeaProjects/demo/.idea/workspace.xml" timestamp="1650657238663" />
+    <file path="/Users/doudou/IdeaProjects/demo/.idea/workspace.xml" timestamp="1651395343488" />
   </project-files>
 </conversion>

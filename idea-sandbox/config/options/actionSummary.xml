@@ -14,7 +14,7 @@
         <ActionSummary times="6" last="1650335508564" />
       </entry>
       <entry key="EditorBackSpace">
-        <ActionSummary times="27" last="1650488400859" />
+        <ActionSummary times="55" last="1650959790162" />
       </entry>
       <entry key="EditorCopy">
         <ActionSummary times="2" last="1650555561631" />
@@ -31,20 +31,23 @@
       <entry key="WelcomeScreen.CreateNewProject">
         <ActionSummary times="2" last="1650334410850" />
       </entry>
+      <entry key="WelcomeScreen.Plugins">
+        <ActionSummary times="1" last="1650726354915" />
+      </entry>
       <entry key="WelcomeScreen.Settings">
-        <ActionSummary times="1" last="1650657824453" />
+        <ActionSummary times="2" last="1650726436646" />
       </entry>
       <entry key="com.intellij.database.dataSource.LocalDataSourceManager$2">
         <ActionSummary times="1" last="1650334811087" />
       </entry>
       <entry key="com.intellij.ide.ReopenProjectAction">
-        <ActionSummary times="1" last="1650337057090" />
+        <ActionSummary times="2" last="1650726978059" />
       </entry>
       <entry key="com.intellij.openapi.wm.impl.ToolWindowHeader$HideAction">
-        <ActionSummary times="4" last="1650564197776" />
+        <ActionSummary times="6" last="1650727143881" />
       </entry>
       <entry key="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$2">
-        <ActionSummary times="1" last="1650657821863" />
+        <ActionSummary times="3" last="1650726431328" />
       </entry>
     </data>
   </component>

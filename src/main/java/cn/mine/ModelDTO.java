@@ -1,6 +1,5 @@
 package cn.mine;
 
-import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
 
 import java.util.Locale;
@@ -11,7 +10,6 @@ import java.util.Locale;
  * @author : XDD
  * @date : 2022-04-19 14:10
  */
-@Data
 public class ModelDTO {
 
     /**
