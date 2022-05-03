@@ -1,10 +1,10 @@
 plugins {
     id 'java'
-    id 'org.jetbrains.intellij' version '0.6.3'
+    id 'org.jetbrains.intellij' version '0.7.2'
 }
 
 group 'xdd.idea.plugin'
-version '1.0.8'
+version '1.0.9'
 
 sourceCompatibility = 1.8
 
@@ -36,11 +36,13 @@ tasks.withType(Javadoc) {
 
 patchPluginXml {
     changeNotes """
-      <h4>1.0.0</h4>
+      <h4>1.0.9</h4>
       <ul>
+          <li>fixed some bugs</li>
           <li>support SpringBoot</li>
           <li>enhance mybatis-plus</li>
           <li>simplify development</li>
+          <li>optimization generator Gui</li>
       </ul>
     """
 }

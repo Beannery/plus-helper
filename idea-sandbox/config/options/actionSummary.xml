@@ -8,7 +8,7 @@
         <ActionSummary times="1" last="1650334806526" />
       </entry>
       <entry key="DatabaseView.PropertiesAction">
-        <ActionSummary times="3" last="1650335513063" />
+        <ActionSummary times="7" last="1651580103676" />
       </entry>
       <entry key="DatabaseView.Refresh">
         <ActionSummary times="6" last="1650335508564" />
@@ -28,6 +28,9 @@
       <entry key="EditorPaste">
         <ActionSummary times="2" last="1650334836393" />
       </entry>
+      <entry key="Jdbc.OpenEditor.DDL">
+        <ActionSummary times="2" last="1651580070603" />
+      </entry>
       <entry key="WelcomeScreen.CreateNewProject">
         <ActionSummary times="2" last="1650334410850" />
       </entry>
@@ -41,7 +44,7 @@
         <ActionSummary times="1" last="1650334811087" />
       </entry>
       <entry key="com.intellij.ide.ReopenProjectAction">
-        <ActionSummary times="2" last="1650726978059" />
+        <ActionSummary times="4" last="1651593278508" />
       </entry>
       <entry key="com.intellij.openapi.wm.impl.ToolWindowHeader$HideAction">
         <ActionSummary times="6" last="1650727143881" />

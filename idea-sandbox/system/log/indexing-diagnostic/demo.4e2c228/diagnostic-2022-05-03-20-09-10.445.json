@@ -1,0 +1,1833 @@
+{
+  "appInfo" : {
+    "build" : "212.4746.92",
+    "buildDate" : "2021-07-27T07:09:38.789Z[UTC]",
+    "productCode" : "IU",
+    "generated" : "2022-05-03T12:09:10.448548Z",
+    "os" : "macOS 10.15.7",
+    "runtime" : "Amazon.com Inc. 11.0.14.1 11.0.14.1+10-LTS"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 536870912,
+    "numberOfProcessors" : 8,
+    "maxNumberOfIndexingThreads" : 4,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "projectIndexingHistory" : {
+    "projectName" : "demo",
+    "times" : {
+      "indexingReason" : "On project open",
+      "totalUpdatingTime" : 42458816849,
+      "indexingTime" : 32099262000,
+      "contentLoadingTime" : 4504853715,
+      "scanFilesTime" : 10339207000,
+      "pushPropertiesTime" : 22000,
+      "indexExtensionsTime" : 0,
+      "updatingStart" : "2022-05-03T12:08:27.985435Z",
+      "updatingEnd" : "2022-05-03T12:09:10.444675Z",
+      "totalSuspendedTime" : 0,
+      "wasInterrupted" : false
+    },
+    "fileCount" : {
+      "numberOfFileProviders" : 19,
+      "numberOfScannedFiles" : 52217,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringScan" : 0,
+      "numberOfFilesScheduledForIndexingAfterScan" : 51486,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringIndexingStage" : 0,
+      "numberOfFilesIndexedWithLoadingContent" : 51486
+    },
+    "totalStatsPerFileType" : [ {
+      "fileType" : "CLASS",
+      "partOfTotalProcessingTime" : {
+        "part" : 72714794475,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 12876112840,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 39151,
+      "totalFilesSize" : 127549057,
+      "indexingSpeed" : {
+        "totalBytes" : 127549057,
+        "totalTime" : 72714794475
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 39151,
+        "totalFilesSize" : 127549057,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 72714794475,
+          "total" : 72714794475
+        }
+      } ]
+    }, {
+      "fileType" : "JAVA",
+      "partOfTotalProcessingTime" : {
+        "part" : 29888293240,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 3759436010,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 10243,
+      "totalFilesSize" : 107400088,
+      "indexingSpeed" : {
+        "totalBytes" : 107400088,
+        "totalTime" : 29888293240
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 10209,
+        "totalFilesSize" : 107377807,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 29452968138,
+          "total" : 29888293240
+        }
+      }, {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 34,
+        "totalFilesSize" : 22281,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 435325102,
+          "total" : 29888293240
+        }
+      } ]
+    }, {
+      "fileType" : "XML",
+      "partOfTotalProcessingTime" : {
+        "part" : 9129366321,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 350498641,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 314,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 9129366321
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 298,
+        "totalFilesSize" : 11500377,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 9033534925,
+          "total" : 9129366321
+        }
+      }, {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 15,
+        "totalFilesSize" : 109231,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 83529745,
+          "total" : 9129366321
+        }
+      }, {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 1430,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 12301651,
+          "total" : 9129366321
+        }
+      } ]
+    }, {
+      "fileType" : "Properties",
+      "partOfTotalProcessingTime" : {
+        "part" : 4400944924,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 489576122,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 946,
+      "totalFilesSize" : 4232777,
+      "indexingSpeed" : {
+        "totalBytes" : 4232777,
+        "totalTime" : 4400944924
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 944,
+        "totalFilesSize" : 4232543,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 4392519169,
+          "total" : 4400944924
+        }
+      }, {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 234,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 8425755,
+          "total" : 4400944924
+        }
+      } ]
+    }, {
+      "fileType" : "DTD",
+      "partOfTotalProcessingTime" : {
+        "part" : 2172074809,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 64802487,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 146,
+      "totalFilesSize" : 2814838,
+      "indexingSpeed" : {
+        "totalBytes" : 2814838,
+        "totalTime" : 2172074809
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 144,
+        "totalFilesSize" : 2810448,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 2168219414,
+          "total" : 2172074809
+        }
+      }, {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 4390,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 3855395,
+          "total" : 2172074809
+        }
+      } ]
+    }, {
+      "fileType" : "JavaScript",
+      "partOfTotalProcessingTime" : {
+        "part" : 2024742567,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 7305919,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 16,
+      "totalFilesSize" : 269074,
+      "indexingSpeed" : {
+        "totalBytes" : 269074,
+        "totalTime" : 2024742567
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 16,
+        "totalFilesSize" : 269074,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 2024742567,
+          "total" : 2024742567
+        }
+      } ]
+    }, {
+      "fileType" : "CSS",
+      "partOfTotalProcessingTime" : {
+        "part" : 1300529067,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 13416764,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 18,
+      "totalFilesSize" : 449845,
+      "indexingSpeed" : {
+        "totalBytes" : 449845,
+        "totalTime" : 1300529067
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 18,
+        "totalFilesSize" : 449845,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1300529067,
+          "total" : 1300529067
+        }
+      } ]
+    }, {
+      "fileType" : "TypeScript",
+      "partOfTotalProcessingTime" : {
+        "part" : 676875050,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 54779544,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 74,
+      "totalFilesSize" : 1727406,
+      "indexingSpeed" : {
+        "totalBytes" : 1727406,
+        "totalTime" : 676875050
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'JS required libraries' (project)",
+        "numberOfFiles" : 37,
+        "totalFilesSize" : 1229734,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 619977610,
+          "total" : 676875050
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'TypeScript bundled libraries' (project)",
+        "numberOfFiles" : 36,
+        "totalFilesSize" : 361431,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 45600788,
+          "total" : 676875050
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'JS required libraries' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 136241,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 11296652,
+          "total" : 676875050
+        }
+      } ]
+    }, {
+      "fileType" : "XHTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 472295068,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1448374,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 2908,
+      "indexingSpeed" : {
+        "totalBytes" : 2908,
+        "totalTime" : 472295068
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 2908,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 472295068,
+          "total" : 472295068
+        }
+      } ]
+    }, {
+      "fileType" : "PLAIN_TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 419617485,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 28537544,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 326,
+      "totalFilesSize" : 853312,
+      "indexingSpeed" : {
+        "totalBytes" : 853312,
+        "totalTime" : 419617485
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 324,
+        "totalFilesSize" : 843324,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 414633712,
+          "total" : 419617485
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 9988,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 4983773,
+          "total" : 419617485
+        }
+      } ]
+    }, {
+      "fileType" : "JSON",
+      "partOfTotalProcessingTime" : {
+        "part" : 391224724,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 6063996,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 5,
+      "totalFilesSize" : 274181,
+      "indexingSpeed" : {
+        "totalBytes" : 274181,
+        "totalTime" : 391224724
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 272929,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 378864482,
+          "total" : 391224724
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.HttpRequestCollectionProvider@815e1f6' (non-project)",
+        "numberOfFiles" : 3,
+        "totalFilesSize" : 301,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 10819555,
+          "total" : 391224724
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.run.HttpClientDynamicVariablesStubController@28dd5e75' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 951,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1540687,
+          "total" : 391224724
+        }
+      } ]
+    }, {
+      "fileType" : "SQL",
+      "partOfTotalProcessingTime" : {
+        "part" : 382484026,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 331647,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 0,
+      "indexingSpeed" : {
+        "totalBytes" : 0,
+        "totalTime" : 382484026
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'Scratches & Consoles' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 0,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 382484026,
+          "total" : 382484026
+        }
+      } ]
+    }, {
+      "fileType" : "RNG Compact",
+      "partOfTotalProcessingTime" : {
+        "part" : 321720981,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 23059256,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 124,
+      "totalFilesSize" : 468783,
+      "indexingSpeed" : {
+        "totalBytes" : 468783,
+        "totalTime" : 321720981
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 124,
+        "totalFilesSize" : 468783,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 321720981,
+          "total" : 321720981
+        }
+      } ]
+    }, {
+      "fileType" : "SCSS",
+      "partOfTotalProcessingTime" : {
+        "part" : 277589498,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 3027036,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 8,
+      "totalFilesSize" : 63359,
+      "indexingSpeed" : {
+        "totalBytes" : 63359,
+        "totalTime" : 277589498
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'org.jetbrains.plugins.scss.index.SassScssIndexedRootProvider@225e5d9c' (non-project)",
+        "numberOfFiles" : 8,
+        "totalFilesSize" : 63359,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 277589498,
+          "total" : 277589498
+        }
+      } ]
+    }, {
+      "fileType" : "textmate",
+      "partOfTotalProcessingTime" : {
+        "part" : 231177831,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 945453,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 4,
+      "totalFilesSize" : 10838,
+      "indexingSpeed" : {
+        "totalBytes" : 10838,
+        "totalTime" : 231177831
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 1570,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 214195935,
+          "total" : 231177831
+        }
+      }, {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 6734,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 15838241,
+          "total" : 231177831
+        }
+      }, {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 2534,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1143655,
+          "total" : 231177831
+        }
+      } ]
+    }, {
+      "fileType" : "HTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 146109380,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 5082694,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 24436,
+      "indexingSpeed" : {
+        "totalBytes" : 24436,
+        "totalTime" : 146109380
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 24436,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 146109380,
+          "total" : 146109380
+        }
+      } ]
+    }, {
+      "fileType" : "Kotlin",
+      "partOfTotalProcessingTime" : {
+        "part" : 137317779,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 842386,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 5495,
+      "indexingSpeed" : {
+        "totalBytes" : 5495,
+        "totalTime" : 137317779
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'Scratches & Consoles' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 5495,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 137317779,
+          "total" : 137317779
+        }
+      } ]
+    }, {
+      "fileType" : "C++",
+      "partOfTotalProcessingTime" : {
+        "part" : 135022775,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 6761165,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 19,
+      "totalFilesSize" : 201420,
+      "indexingSpeed" : {
+        "totalBytes" : 201420,
+        "totalTime" : 135022775
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 19,
+        "totalFilesSize" : 201420,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 135022775,
+          "total" : 135022775
+        }
+      } ]
+    }, {
+      "fileType" : "Markdown",
+      "partOfTotalProcessingTime" : {
+        "part" : 121433100,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 583612,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 891,
+      "indexingSpeed" : {
+        "totalBytes" : 891,
+        "totalTime" : 121433100
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 891,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 121433100,
+          "total" : 121433100
+        }
+      } ]
+    }, {
+      "fileType" : "Manifest",
+      "partOfTotalProcessingTime" : {
+        "part" : 119233004,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 23512264,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 28,
+      "totalFilesSize" : 48430,
+      "indexingSpeed" : {
+        "totalBytes" : 48430,
+        "totalTime" : 119233004
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 28,
+        "totalFilesSize" : 48430,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 119233004,
+          "total" : 119233004
+        }
+      } ]
+    }, {
+      "fileType" : "Shell Script",
+      "partOfTotalProcessingTime" : {
+        "part" : 61225674,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1939460,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 10,
+      "totalFilesSize" : 22745,
+      "indexingSpeed" : {
+        "totalBytes" : 22745,
+        "totalTime" : 61225674
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 10284,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 45781471,
+          "total" : 61225674
+        }
+      }, {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 8,
+        "totalFilesSize" : 11274,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 13763687,
+          "total" : 61225674
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 1187,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1680516,
+          "total" : 61225674
+        }
+      } ]
+    }, {
+      "fileType" : "Flow",
+      "partOfTotalProcessingTime" : {
+        "part" : 28967359,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 8836019,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 12,
+      "totalFilesSize" : 369298,
+      "indexingSpeed" : {
+        "totalBytes" : 369298,
+        "totalTime" : 28967359
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'JS required libraries' (non-project)",
+        "numberOfFiles" : 10,
+        "totalFilesSize" : 126043,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 21169411,
+          "total" : 28967359
+        }
+      }, {
+        "providerName" : "Indexable set contributor 'JS required libraries' (project)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 243255,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 7797948,
+          "total" : 28967359
+        }
+      } ]
+    }, {
+      "fileType" : "SPI",
+      "partOfTotalProcessingTime" : {
+        "part" : 23518318,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 4345795,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 24,
+      "totalFilesSize" : 4689,
+      "indexingSpeed" : {
+        "totalBytes" : 4689,
+        "totalTime" : 23518318
+      },
+      "biggestContributors" : [ {
+        "providerName" : "JDK 1.8",
+        "numberOfFiles" : 24,
+        "totalFilesSize" : 4689,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 23518318,
+          "total" : 23518318
+        }
+      } ]
+    }, {
+      "fileType" : "PATCH",
+      "partOfTotalProcessingTime" : {
+        "part" : 7869534,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1259922,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 8,
+      "totalFilesSize" : 4449,
+      "indexingSpeed" : {
+        "totalBytes" : 4449,
+        "totalTime" : 7869534
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+        "numberOfFiles" : 8,
+        "totalFilesSize" : 4449,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 7869534,
+          "total" : 7869534
+        }
+      } ]
+    }, {
+      "fileType" : "GitIgnore file",
+      "partOfTotalProcessingTime" : {
+        "part" : 6574923,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 707621,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 395,
+      "indexingSpeed" : {
+        "totalBytes" : 395,
+        "totalTime" : 6574923
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 395,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 6574923,
+          "total" : 6574923
+        }
+      } ]
+    }, {
+      "fileType" : "HTTP Request",
+      "partOfTotalProcessingTime" : {
+        "part" : 5392901,
+        "total" : 125596394813
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 752565,
+        "total" : 17733965136
+      },
+      "totalNumberOfFiles" : 4,
+      "totalFilesSize" : 3348,
+      "indexingSpeed" : {
+        "totalBytes" : 3348,
+        "totalTime" : 5392901
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.HttpRequestCollectionProvider@815e1f6' (non-project)",
+        "numberOfFiles" : 4,
+        "totalFilesSize" : 3348,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 5392901,
+          "total" : 5392901
+        }
+      } ]
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "Stubs",
+      "partOfTotalIndexingTime" : {
+        "part" : 27977938243,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 40563,
+      "totalNumberOfFilesIndexedByExtensions" : 85,
+      "totalFilesSize" : 146315985,
+      "indexingSpeed" : {
+        "totalBytes" : 146315985,
+        "totalTime" : 27977938243
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "IdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 12804987181,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 12324,
+      "totalNumberOfFilesIndexedByExtensions" : 85,
+      "totalFilesSize" : 130574594,
+      "indexingSpeed" : {
+        "totalBytes" : 130574594,
+        "totalTime" : 12804987181
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "Trigram.Index",
+      "partOfTotalIndexingTime" : {
+        "part" : 6385292977,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 12334,
+      "totalNumberOfFilesIndexedByExtensions" : 85,
+      "totalFilesSize" : 130863828,
+      "indexingSpeed" : {
+        "totalBytes" : 130863828,
+        "totalTime" : 6385292977
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "bytecodeAnalysis",
+      "partOfTotalIndexingTime" : {
+        "part" : 3875938175,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 39147,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 127535844,
+      "indexingSpeed" : {
+        "totalBytes" : 127535844,
+        "totalTime" : 3875938175
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinClassFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 2301308061,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 39147,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 127535844,
+      "indexingSpeed" : {
+        "totalBytes" : 127535844,
+        "totalTime" : 2301308061
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "XmlNamespaces",
+      "partOfTotalIndexingTime" : {
+        "part" : 1458942783,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 252,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 7048218,
+      "indexingSpeed" : {
+        "totalBytes" : 7048218,
+        "totalTime" : 1458942783
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.versions.KotlinJvmMetadataVersionIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1254317863,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 39147,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 127535844,
+      "indexingSpeed" : {
+        "totalBytes" : 127535844,
+        "totalTime" : 1254317863
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "XmlTagNames",
+      "partOfTotalIndexingTime" : {
+        "part" : 567998280,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 84,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 2977047,
+      "indexingSpeed" : {
+        "totalBytes" : 2977047,
+        "totalTime" : 567998280
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "SchemaTypeInheritance",
+      "partOfTotalIndexingTime" : {
+        "part" : 557675255,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 84,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 2977047,
+      "indexingSpeed" : {
+        "totalBytes" : 2977047,
+        "totalTime" : 557675255
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "SpringXmlBeansIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 422151065,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 422151065
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "TodoIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 379971630,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 42,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 47529,
+      "indexingSpeed" : {
+        "totalBytes" : 47529,
+        "totalTime" : 379971630
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "CompassFunctionsIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 211933737,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1217,
+      "indexingSpeed" : {
+        "totalBytes" : 1217,
+        "totalTime" : 211933737
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "js.string.literal.words.index",
+      "partOfTotalIndexingTime" : {
+        "part" : 148404658,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 102,
+      "totalNumberOfFilesIndexedByExtensions" : 85,
+      "totalFilesSize" : 2365778,
+      "indexingSpeed" : {
+        "totalBytes" : 2365778,
+        "totalTime" : 148404658
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "js.implicit.elements.index",
+      "partOfTotalIndexingTime" : {
+        "part" : 111940416,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 24436,
+      "indexingSpeed" : {
+        "totalBytes" : 24436,
+        "totalTime" : 111940416
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "xmlProperties",
+      "partOfTotalIndexingTime" : {
+        "part" : 104697941,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 43,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 2386642,
+      "indexingSpeed" : {
+        "totalBytes" : 2386642,
+        "totalTime" : 104697941
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "js.custom.single.entry.index",
+      "partOfTotalIndexingTime" : {
+        "part" : 85696788,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 102,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 2365778,
+      "indexingSpeed" : {
+        "totalBytes" : 2365778,
+        "totalTime" : 85696788
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "DomFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 80109996,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 80109996
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "json.file.root.values",
+      "partOfTotalIndexingTime" : {
+        "part" : 52675290,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 5,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 274181,
+      "indexingSpeed" : {
+        "totalBytes" : 274181,
+        "totalTime" : 52675290
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "taglibUris",
+      "partOfTotalIndexingTime" : {
+        "part" : 44323278,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 40,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 4262838,
+      "indexingSpeed" : {
+        "totalBytes" : 4262838,
+        "totalTime" : 44323278
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointClassIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 13499966,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 13499966
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "java.null.method.argument",
+      "partOfTotalIndexingTime" : {
+        "part" : 12191701,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 21,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 14360,
+      "indexingSpeed" : {
+        "totalBytes" : 14360,
+        "totalTime" : 12191701
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "IdeaPluginRegistrationIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 12045458,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 12045458
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "HashFragmentIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 8074143,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 22,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 14575,
+      "indexingSpeed" : {
+        "totalBytes" : 14575,
+        "totalTime" : 8074143
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "PluginIdModuleIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 6464731,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 6464731
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "PluginIdDependenciesIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 6275634,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 6275634
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 5970313,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 11611038,
+      "indexingSpeed" : {
+        "totalBytes" : 11611038,
+        "totalTime" : 5970313
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.versions.KotlinJsMetadataVersionIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 4958663,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 28,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 638372,
+      "indexingSpeed" : {
+        "totalBytes" : 638372,
+        "totalTime" : 4958663
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "http.request.execution.environment",
+      "partOfTotalIndexingTime" : {
+        "part" : 4875621,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 2,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 255,
+      "indexingSpeed" : {
+        "totalBytes" : 255,
+        "totalTime" : 4875621
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "js.test.names",
+      "partOfTotalIndexingTime" : {
+        "part" : 4308604,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 12,
+      "totalNumberOfFilesIndexedByExtensions" : 12,
+      "totalFilesSize" : 369298,
+      "indexingSpeed" : {
+        "totalBytes" : 369298,
+        "totalTime" : 4308604
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "java.fun.expression",
+      "partOfTotalIndexingTime" : {
+        "part" : 3138041,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 21,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 14360,
+      "indexingSpeed" : {
+        "totalBytes" : 14360,
+        "totalTime" : 3138041
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinStdlibIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1615103,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 28,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 48430,
+      "indexingSpeed" : {
+        "totalBytes" : 48430,
+        "totalTime" : 1615103
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "fileIncludes",
+      "partOfTotalIndexingTime" : {
+        "part" : 1425757,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1430,
+      "indexingSpeed" : {
+        "totalBytes" : 1430,
+        "totalTime" : 1425757
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "java.binary.plus.expression",
+      "partOfTotalIndexingTime" : {
+        "part" : 1414226,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 21,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 14360,
+      "indexingSpeed" : {
+        "totalBytes" : 14360,
+        "totalTime" : 1414226
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "OpenapiSpecificationContentIndexer",
+      "partOfTotalIndexingTime" : {
+        "part" : 1161134,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 4,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1252,
+      "indexingSpeed" : {
+        "totalBytes" : 1252,
+        "totalTime" : 1161134
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "java.cucumber.java8.step",
+      "partOfTotalIndexingTime" : {
+        "part" : 990772,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 21,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 14360,
+      "indexingSpeed" : {
+        "totalBytes" : 14360,
+        "totalTime" : 990772
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "ant-imports",
+      "partOfTotalIndexingTime" : {
+        "part" : 960302,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1430,
+      "indexingSpeed" : {
+        "totalBytes" : 1430,
+        "totalTime" : 960302
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinPackageSourcesMemberNamesIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 440732,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 5495,
+      "indexingSpeed" : {
+        "totalBytes" : 5495,
+        "totalTime" : 440732
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "FrameworkDetectionIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 302786,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1430,
+      "indexingSpeed" : {
+        "totalBytes" : 1430,
+        "totalTime" : 302786
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "RelaxSymbolIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 63004,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1430,
+      "indexingSpeed" : {
+        "totalBytes" : 1430,
+        "totalTime" : 63004
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "XsltSymbolIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 57418,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1430,
+      "indexingSpeed" : {
+        "totalBytes" : 1430,
+        "totalTime" : 57418
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    }, {
+      "indexId" : "filetypes",
+      "partOfTotalIndexingTime" : {
+        "part" : 15507,
+        "total" : 58916553233
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 6734,
+      "indexingSpeed" : {
+        "totalBytes" : 6734,
+        "totalTime" : 15507
+      },
+      "snapshotInputMappingStats" : {
+        "totalRequests" : 0,
+        "totalMisses" : 0,
+        "totalHits" : 0
+      }
+    } ],
+    "scanningStatistics" : [ {
+      "providerName" : "JDK 1.8",
+      "numberOfScannedFiles" : 51475,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 50760,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 6297577411,
+      "timeProcessingUpToDateFiles" : 685666764,
+      "timeUpdatingContentLessIndexes" : 2720371866,
+      "timeIndexingWithoutContent" : 344892200
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+      "numberOfScannedFiles" : 581,
+      "numberOfSkippedFiles" : 11,
+      "numberOfFilesForIndexing" : 581,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 848436324,
+      "timeProcessingUpToDateFiles" : 45092447,
+      "timeUpdatingContentLessIndexes" : 447674067,
+      "timeIndexingWithoutContent" : 27882535
+    }, {
+      "providerName" : "Module 'demo'",
+      "numberOfScannedFiles" : 57,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 41,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 249826239,
+      "timeProcessingUpToDateFiles" : 11900122,
+      "timeUpdatingContentLessIndexes" : 119429704,
+      "timeIndexingWithoutContent" : 6315873
+    }, {
+      "providerName" : "Indexable set contributor 'JS required libraries' (project)",
+      "numberOfScannedFiles" : 39,
+      "numberOfSkippedFiles" : 37,
+      "numberOfFilesForIndexing" : 39,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 158697148,
+      "timeProcessingUpToDateFiles" : 10611170,
+      "timeUpdatingContentLessIndexes" : 53682549,
+      "timeIndexingWithoutContent" : 15314794
+    }, {
+      "providerName" : "Indexable set contributor 'TypeScript bundled libraries' (project)",
+      "numberOfScannedFiles" : 36,
+      "numberOfSkippedFiles" : 29,
+      "numberOfFilesForIndexing" : 36,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 98544892,
+      "timeProcessingUpToDateFiles" : 9454494,
+      "timeUpdatingContentLessIndexes" : 34940672,
+      "timeIndexingWithoutContent" : 4279129
+    }, {
+      "providerName" : "Indexable set contributor 'JS required libraries' (non-project)",
+      "numberOfScannedFiles" : 11,
+      "numberOfSkippedFiles" : 2,
+      "numberOfFilesForIndexing" : 11,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 79723058,
+      "timeProcessingUpToDateFiles" : 2874397,
+      "timeUpdatingContentLessIndexes" : 13838298,
+      "timeIndexingWithoutContent" : 5320455
+    }, {
+      "providerName" : "Indexable set contributor 'org.jetbrains.plugins.scss.index.SassScssIndexedRootProvider@225e5d9c' (non-project)",
+      "numberOfScannedFiles" : 8,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 8,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 49400662,
+      "timeProcessingUpToDateFiles" : 2623798,
+      "timeUpdatingContentLessIndexes" : 8164021,
+      "timeIndexingWithoutContent" : 883540
+    }, {
+      "providerName" : "Indexable set contributor 'Scratches & Consoles' (non-project)",
+      "numberOfScannedFiles" : 2,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 2,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 42793527,
+      "timeProcessingUpToDateFiles" : 507234,
+      "timeUpdatingContentLessIndexes" : 5960187,
+      "timeIndexingWithoutContent" : 181109
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.run.HttpClientDynamicVariablesStubController@28dd5e75' (non-project)",
+      "numberOfScannedFiles" : 1,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 1,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 17388179,
+      "timeProcessingUpToDateFiles" : 221829,
+      "timeUpdatingContentLessIndexes" : 2592120,
+      "timeIndexingWithoutContent" : 91743
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.HttpRequestCollectionProvider@815e1f6' (non-project)",
+      "numberOfScannedFiles" : 7,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 7,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 14474556,
+      "timeProcessingUpToDateFiles" : 963200,
+      "timeUpdatingContentLessIndexes" : 2601095,
+      "timeIndexingWithoutContent" : 535755
+    }, {
+      "providerName" : "Indexable set contributor 'Scratches & Consoles' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'org.jetbrains.plugins.scss.index.SassScssIndexedRootProvider@225e5d9c' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'TypeScript bundled libraries' (non-project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.HttpRequestCollectionProvider@815e1f6' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.run.HttpClientDynamicVariablesStubController@28dd5e75' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'Kotlin Script dependencies' (non-project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "Indexable set contributor 'Kotlin Script dependencies' (project)",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    }, {
+      "providerName" : "com.intellij.openapi.roots.ImmutableSyntheticLibrary@1680d6a0",
+      "numberOfScannedFiles" : 0,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "scanningTime" : 0,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContent" : 0
+    } ],
+    "fileProviderStatistics" : [ {
+      "providerName" : "JDK 1.8",
+      "totalNumberOfIndexedFiles" : 50760,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 27991279504,
+      "contentLoadingTime" : 4343942771,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ {
+        "fileName" : "dtjava.js",
+        "processingTime" : 747737462,
+        "indexingTime" : 717128803,
+        "contentLoadingTime" : 1957930
+      } ]
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.javaee.ExternalResourcesRootsProvider@15b3d221' (non-project)",
+      "totalNumberOfIndexedFiles" : 581,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 3163951117,
+      "contentLoadingTime" : 109891976,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'JS required libraries' (project)",
+      "totalNumberOfIndexedFiles" : 39,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 401338822,
+      "contentLoadingTime" : 22793688,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ {
+        "fileName" : "nashorn.d.ts",
+        "processingTime" : 537722930,
+        "indexingTime" : 533452750,
+        "contentLoadingTime" : 3057641
+      } ]
+    }, {
+      "providerName" : "Indexable set contributor 'org.jetbrains.plugins.scss.index.SassScssIndexedRootProvider@225e5d9c' (non-project)",
+      "totalNumberOfIndexedFiles" : 8,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 177463809,
+      "contentLoadingTime" : 1935193,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Module 'demo'",
+      "totalNumberOfIndexedFiles" : 41,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 162091694,
+      "contentLoadingTime" : 6853279,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'Scratches & Consoles' (non-project)",
+      "totalNumberOfIndexedFiles" : 2,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 130491146,
+      "contentLoadingTime" : 294729,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'TypeScript bundled libraries' (project)",
+      "totalNumberOfIndexedFiles" : 36,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 29152722,
+      "contentLoadingTime" : 12153828,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'JS required libraries' (non-project)",
+      "totalNumberOfIndexedFiles" : 11,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 20755652,
+      "contentLoadingTime" : 5722104,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.HttpRequestCollectionProvider@815e1f6' (non-project)",
+      "totalNumberOfIndexedFiles" : 7,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 10364672,
+      "contentLoadingTime" : 1235569,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    }, {
+      "providerName" : "Indexable set contributor 'com.intellij.httpClient.http.request.run.HttpClientDynamicVariablesStubController@28dd5e75' (non-project)",
+      "totalNumberOfIndexedFiles" : 1,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalIndexingTime" : 389129,
+      "contentLoadingTime" : 30578,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ]
+    } ]
+  }
+}
