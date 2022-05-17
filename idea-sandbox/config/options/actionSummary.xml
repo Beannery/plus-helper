@@ -1,6 +1,9 @@
 <application>
   <component name="ActionsLocalSummary">
     <data>
+      <entry key="$Delete">
+        <ActionSummary times="3" last="1652069593623" />
+      </entry>
       <entry key="$Undo">
         <ActionSummary times="1" last="1650488403667" />
       </entry>
@@ -31,6 +34,9 @@
       <entry key="Jdbc.OpenEditor.DDL">
         <ActionSummary times="2" last="1651580070603" />
       </entry>
+      <entry key="ModifyObject">
+        <ActionSummary times="3" last="1652070423625" />
+      </entry>
       <entry key="WelcomeScreen.CreateNewProject">
         <ActionSummary times="2" last="1650334410850" />
       </entry>
@@ -44,7 +50,7 @@
         <ActionSummary times="1" last="1650334811087" />
       </entry>
       <entry key="com.intellij.ide.ReopenProjectAction">
-        <ActionSummary times="4" last="1651593278508" />
+        <ActionSummary times="5" last="1652065905330" />
       </entry>
       <entry key="com.intellij.openapi.wm.impl.ToolWindowHeader$HideAction">
         <ActionSummary times="6" last="1650727143881" />

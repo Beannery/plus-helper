@@ -1,25 +1,50 @@
-<idea-plugin>
-  <version>1.0.8</version>
+<idea-plugin require-restart="false">
+  <version>1.0.13</version>
   <change-notes>
-      &lt;h4&gt;1.0.0&lt;/h4&gt;
+ &lt;h4&gt;1.0.13&lt;/h4&gt;
       &lt;ul&gt;
+          &lt;li&gt;fixed some bugs&lt;/li&gt;
+      &lt;/ul&gt;
+ &lt;h4&gt;1.0.12&lt;/h4&gt;
+      &lt;ul&gt;
+          &lt;li&gt;fixed some bugs&lt;/li&gt;
+          &lt;li&gt;generate primary key annotation by javaType&lt;/li&gt;
+          &lt;li&gt;generate like query annotation when columnName contains 'name'、'title'、'mobile'&lt;/li&gt;
+          &lt;li&gt;add 'defaultValue' and 'columnLength' comment with field&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;h4&gt;1.0.11&lt;/h4&gt;
+      &lt;ul&gt;
+          &lt;li&gt;fixed some bugs&lt;/li&gt;
           &lt;li&gt;support SpringBoot&lt;/li&gt;
           &lt;li&gt;enhance mybatis-plus&lt;/li&gt;
           &lt;li&gt;simplify development&lt;/li&gt;
+          &lt;li&gt;optimization generator Gui&lt;/li&gt;
       &lt;/ul&gt;
     </change-notes>
   <id>xdd-idea-plugin-plus-helper</id>
   <name>Plus-Helper</name>
-  <vendor email="1205628820@qq.com" url="http://www.lootom-ai.com"/>
+  <vendor email="1205628820@qq.com"/>
   <description>
-      &lt;h3&gt;Built to simplify development for MP&lt;/H3&gt;
-      Just design the table, you can generate common CRUD of the table&lt;br&gt;
-      &lt;h5&gt;&lt;em&gt;Author:XDD Of HuaSheng&lt;/em&gt;&lt;h5&gt;
+    Plus-Helper plugin
+    &lt;h2&gt;Description:&lt;/h2&gt;
+      &lt;h3&gt;Built to simplify development for MyBatis-Plus&lt;/H3&gt;
+      Just design the table, you can generate CRUD of the module from its table&lt;br&gt;
+      &lt;h2&gt;Features:&lt;/h2&gt;
+     &lt;ul&gt;
+          &lt;li&gt;generator entity&lt;/li&gt;
+          &lt;li&gt;generator mapper&lt;/li&gt;
+          &lt;li&gt;generator service&lt;/li&gt;
+          &lt;li&gt;generator controller with choice&lt;/li&gt;
+          &lt;li&gt;provide mybatis generator Gui easily&lt;/li&gt;
+          &lt;li&gt;storage recently selected directory&lt;/li&gt;
+          &lt;li&gt;scan and verify the BaseService.java、BaseController.java and IEntity.java files&lt;/li&gt;
+     &lt;/ul&gt;
+      &lt;h5 style="color:gray"&gt;Author:XDD Of HuaSheng&lt;h5&gt;
       
     </description>
-  <depends>com.intellij.modules.platform</depends>
   <depends>com.intellij.database</depends>
-  <idea-version since-build="202.0"/>
+  <depends>com.intellij.modules.platform</depends>
+  <idea-version since-build="201.0"/>
   <actions>
     <action id="aaamyBatisToolHelper" class="cn.mine.action.MybatisGeneratorMainAction" text="MakeCode" description="Plus-helper" icon="/icons/logo.png">
       <add-to-group group-id="DatabaseViewPopupMenu" anchor="first"/>

@@ -1,7 +1,7 @@
 package ${mapperPackage};
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import  ${entityPackage}.${entityName};
+import ${entityPackage}.${entityName};
 
 /**
 * @author ${author!}

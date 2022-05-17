@@ -88,6 +88,8 @@ public class MybatisGeneratorMainAction extends AnAction {
             ColumnDTO columnDTO = new ColumnDTO();
             columnDTO.setColumnName(column.getName());
             columnDTO.setComment(column.getComment());
+            columnDTO.setDefaultValue(column.getDefault());
+            columnDTO.setColumnLength(column.getDataType().size);
             columnDTO.setTypeName(column.getDataType().typeName);
             columnList.add(columnDTO);
         }

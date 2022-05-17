@@ -66,7 +66,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Messages.showMessageDialog("请填入Service Path", "提示", Messages.getWarningIcon());
             return;
         }
-        if (StringUtils.isEmpty(pathInfo.getControllerPath())) {
+        if (pathInfo.getCreateController()&&StringUtils.isEmpty(pathInfo.getControllerPath())) {
             Messages.showMessageDialog("请填入Controller Path", "提示", Messages.getWarningIcon());
             return;
         }

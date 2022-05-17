@@ -341,3 +341,17 @@ DartSymbolIndex
 MeteorTemplateIndex
 VueNoScriptFilesIndex
 WebComponentsIndex
+ImageFileInfoIndex
+java.simple.property
+RefQueueIndex
+FlexXmlBackedSuperClassesIndex
+FlexXmlBackedImplementedInterfacesIndex
+FlexXmlBackedMembersIndex
+js.style.index
+GwtHtmlFile
+GwtXmlFile
+GwtXmlFileSuperSource
+cfml.component.shortName
+cfml.inheritors.shortName
+cfml.interface.shortName
+js.namespace.including.local.members.index

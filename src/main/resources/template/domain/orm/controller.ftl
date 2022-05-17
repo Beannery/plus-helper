@@ -21,6 +21,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class ${controllerName} extends BaseController<${entityName}> {
 
     @Getter
-    ${serviceName} service;
+    private ${serviceName} service;
 
 }

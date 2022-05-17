@@ -1,7 +1,7 @@
-<idea-plugin>
+<idea-plugin require-restart="false">
     <id>xdd-idea-plugin-plus-helper</id>
     <name>Plus-Helper</name>
-    <vendor email="1205628820@qq.com" url="http://www.lootom-ai.com"/>
+    <vendor email="1205628820@qq.com"/>
 
     <description><![CDATA[
     Plus-Helper plugin
@@ -14,15 +14,17 @@
           <li>generator mapper</li>
           <li>generator service</li>
           <li>generator controller with choice</li>
-          <li>provide mybatis generator Gui</li>
-          <li>save recently selected directory</li>
+          <li>provide mybatis generator Gui easily</li>
+          <li>storage recently selected directory</li>
+          <li>scan and verify the BaseService.java、BaseController.java and IEntity.java files</li>
      </ul>
       <h5 style="color:gray">Author:XDD Of HuaSheng<h5>
       ]]>
     </description>
     <depends>com.intellij.database</depends>
+    <depends>com.intellij.modules.platform</depends>
     <!-- support aliases -->
-    <idea-version since-build="202.0"/>
+    <idea-version since-build="201.0"/>
     <actions>
         <!-- Add your actions here -->
         <action id="aaamyBatisToolHelper" class="cn.mine.action.MybatisGeneratorMainAction"

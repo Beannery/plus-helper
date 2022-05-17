@@ -44,6 +44,31 @@ public class ColumnDTO {
      */
     private String typeName;
 
+    /**
+     * 最大长度
+     */
+    private Integer columnLength;
+
+    /**
+     * 默认值
+     */
+    private String defaultValue;
+
+    public Integer getColumnLength() {
+        return columnLength;
+    }
+
+    public void setColumnLength(Integer columnLength) {
+        this.columnLength = columnLength;
+    }
+
+    public String getDefaultValue() {
+        return defaultValue;
+    }
+
+    public void setDefaultValue(String defaultValue) {
+        this.defaultValue = defaultValue;
+    }
 
     public String getTypeName() {
         return typeName;

@@ -7,9 +7,6 @@ import cn.mine.FileChooserComponent;
 import cn.mine.PlusTemplatesSettings;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;
-import com.intellij.psi.PsiFile;
-import com.intellij.psi.search.FilenameIndex;
-import com.intellij.psi.search.GlobalSearchScope;
 import com.intellij.ui.ToolbarDecorator;
 import com.intellij.ui.table.TableView;
 import com.intellij.uiDesigner.core.GridConstraints;
@@ -34,7 +31,6 @@ import java.util.List;
 public class TablePreviewUI {
     private JPanel     rootPanel;
     private JPanel     listPanel;
-    private JPanel     pathPanel;
     private JTextField entityPath;
     private JTextField mapperPath;
     private JTextField servicePath;
@@ -260,11 +256,13 @@ public class TablePreviewUI {
                 System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
                 if (source.isSelected()) {
                     apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
                     controllerPath.setEnabled(true);
                     controllerPath.addMouseListener(mouseAdapter);
 
                 } else {
                     apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
                     controllerPath.setEnabled(false);
                     controllerPath.removeMouseListener(mouseAdapter);
                 }
