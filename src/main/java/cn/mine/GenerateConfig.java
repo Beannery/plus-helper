@@ -24,6 +24,35 @@ public class GenerateConfig {
 
     private Boolean createController;
 
+    private String yApiProjectId;
+
+    private String yApiToken;
+
+    private Boolean yApiCheck;
+
+    public String getYApiProjectId() {
+        return yApiProjectId;
+    }
+
+    public void setYApiProjectId(String yApiProjectId) {
+        this.yApiProjectId = yApiProjectId;
+    }
+
+    public String getYApiToken() {
+        return yApiToken;
+    }
+
+    public void setYApiToken(String yApiToken) {
+        this.yApiToken = yApiToken;
+    }
+
+    public Boolean getYApiCheck() {
+        return yApiCheck;
+    }
+
+    public void setYApiCheck(Boolean yApiCheck) {
+        this.yApiCheck = yApiCheck;
+    }
 
     public String getEntityPath() {
         return entityPath;

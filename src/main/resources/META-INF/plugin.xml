@@ -21,6 +21,34 @@
       <h5 style="color:gray">Author:XDD Of HuaSheng<h5>
       ]]>
     </description>
+
+    <change-notes><![CDATA[
+     <h4>1.0.14</h4>
+      <ul>
+          <li>support YApi</li>
+          <li>upload 'add'、'removeById'、'modify'、'getById'、'getList'、'getListOfPage' methods to YApi</li>
+      </ul>
+      <h4>1.0.13</h4>
+      <ul>
+          <li>fixed some bugs</li>
+      </ul>
+ <h4>1.0.12</h4>
+      <ul>
+          <li>fixed some bugs</li>
+          <li>generate primary key annotation by javaType</li>
+          <li>generate like query annotation when columnName contains 'name'、'title'、'mobile'</li>
+          <li>add 'defaultValue' and 'columnLength' comment with field</li>
+      </ul>
+      <h4>1.0.11</h4>
+      <ul>
+          <li>fixed some bugs</li>
+          <li>support SpringBoot</li>
+          <li>enhance mybatis-plus</li>
+          <li>simplify development</li>
+          <li>optimization generator Gui</li>
+      </ul>
+      ]]>
+    </change-notes>
     <depends>com.intellij.database</depends>
     <depends>com.intellij.modules.platform</depends>
     <!-- support aliases -->

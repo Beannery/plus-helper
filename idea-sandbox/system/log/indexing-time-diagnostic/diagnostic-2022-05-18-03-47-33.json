@@ -1,0 +1,306 @@
+{
+  "appInfo" : {
+    "build" : "202.6397.94",
+    "buildDate" : "Mon, 27 Jul 2020 18:40:09 +0800",
+    "productCode" : "IU",
+    "generated" : "Wed, 18 May 2022 03:47:33 +0800",
+    "os" : "macOS 10.15.7",
+    "runtime" : "JetBrains s.r.o. 11.0.7 11.0.7+10-b944.20"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 536870912,
+    "numberOfProcessors" : 8,
+    "maxNumberOfIndexingThreads" : 4,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "projectIndexingHistory" : {
+    "projectName" : "demo",
+    "numberOfFileProviders" : 3,
+    "totalNumberOfFiles" : 27,
+    "times" : {
+      "indexingTime" : "4 s 893 ms",
+      "scanFilesTime" : "4 s 657 ms",
+      "pushPropertiesTime" : "138 ms",
+      "indexExtensionsTime" : "< 1 ms",
+      "pushPropertiesStart" : "Wed, 18 May 2022 03:47:28 +0800",
+      "pushPropertiesEnd" : "Wed, 18 May 2022 03:47:28 +0800",
+      "scanFilesStart" : "Wed, 18 May 2022 03:47:28 +0800",
+      "scanFilesEnd" : "Wed, 18 May 2022 03:47:33 +0800",
+      "indexExtensionsStart" : "Wed, 18 May 2022 03:47:28 +0800",
+      "indexExtensionsEnd" : "Wed, 18 May 2022 03:47:28 +0800",
+      "indexingStart" : "Wed, 18 May 2022 03:47:28 +0800",
+      "indexingEnd" : "Wed, 18 May 2022 03:47:33 +0800"
+    },
+    "numberOfIndexingThreads" : 4,
+    "totalStatsPerFileType" : [ {
+      "fileType" : "SQL",
+      "partOfTotalIndexingTime" : "99.9%",
+      "partOfTotalContentLoadingTime" : "49.0%",
+      "totalNumberOfFiles" : 10,
+      "totalFilesSize" : "16.15 kB",
+      "indexingSpeed" : "488.25 kB/s",
+      "biggestContributors" : [ {
+        "providerName" : "com.intellij.ide.scratch.ScratchFileServiceImpl$IndexSetContributor@744388a4",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "0 B",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      }, {
+        "providerName" : "Library 'Maven: ch.qos.logback:logback-classic:1.2.11'",
+        "numberOfFiles" : 9,
+        "totalFilesSize" : "16.15 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "< 1%"
+      } ]
+    }, {
+      "fileType" : "XML",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "5.2%",
+      "totalNumberOfFiles" : 3,
+      "totalFilesSize" : "7.89 kB",
+      "indexingSpeed" : "258.91 MB/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 3,
+        "totalFilesSize" : "7.89 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "JAVA",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "33.8%",
+      "totalNumberOfFiles" : 7,
+      "totalFilesSize" : "5.03 kB",
+      "indexingSpeed" : "288.86 MB/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 7,
+        "totalFilesSize" : "5.03 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "Shell Script",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "1.6%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "10.28 kB",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "10.28 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "GitIgnore file",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "1.6%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "395 B",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "395 B",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "textmate",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "1.6%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "6.73 kB",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "6.73 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "Properties",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "2.7%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "234 B",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "234 B",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "Markdown",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "2.8%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "891 B",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "Module 'demo'",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "891 B",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    }, {
+      "fileType" : "Kotlin",
+      "partOfTotalIndexingTime" : "< 1%",
+      "partOfTotalContentLoadingTime" : "1.7%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "5.5 kB",
+      "indexingSpeed" : "0 B/s",
+      "biggestContributors" : [ {
+        "providerName" : "com.intellij.ide.scratch.ScratchFileServiceImpl$IndexSetContributor@744388a4",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "5.5 kB",
+        "partOfTotalIndexingTimeOfThisFileType" : "100.0%"
+      } ]
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "Stubs",
+      "partOfTotalIndexingTime" : "44.8%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "0 B",
+      "indexingSpeed" : "0 B/s"
+    }, {
+      "indexId" : "TodoIndex",
+      "partOfTotalIndexingTime" : "34.5%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "0 B",
+      "indexingSpeed" : "0 B/s"
+    }, {
+      "indexId" : "IdIndex",
+      "partOfTotalIndexingTime" : "13.2%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "0 B",
+      "indexingSpeed" : "0 B/s"
+    }, {
+      "indexId" : "Trigram.Index",
+      "partOfTotalIndexingTime" : "7.3%",
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : "0 B",
+      "indexingSpeed" : "0 B/s"
+    }, {
+      "indexId" : "HtmlTagIdIndex",
+      "partOfTotalIndexingTime" : "< 1%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "380 B",
+      "indexingSpeed" : "15.09 MB/s"
+    }, {
+      "indexId" : "filetypes",
+      "partOfTotalIndexingTime" : "< 1%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "6.46 kB",
+      "indexingSpeed" : "384.39 MB/s"
+    }, {
+      "indexId" : "FilenameIndex",
+      "partOfTotalIndexingTime" : "< 1%",
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : "6.46 kB",
+      "indexingSpeed" : "472.56 MB/s"
+    } ],
+    "fileProviderStatistics" : [ {
+      "providerName" : "com.intellij.ide.scratch.ScratchFileServiceImpl$IndexSetContributor@744388a4",
+      "totalNumberOfFiles" : 2,
+      "totalIndexingTime" : "43 ms",
+      "statsPerFileType" : [ {
+        "fileType" : "SQL",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "0 B",
+        "partOfTotalIndexingTime" : "100.0%",
+        "partOfTotalContentLoadingTime" : "17.4%"
+      }, {
+        "fileType" : "Kotlin",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "5.5 kB",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "82.6%"
+      } ],
+      "statsPerIndexer" : [ {
+        "indexId" : "Stubs",
+        "partOfTotalIndexingTime" : "44.9%"
+      }, {
+        "indexId" : "TodoIndex",
+        "partOfTotalIndexingTime" : "34.5%"
+      }, {
+        "indexId" : "IdIndex",
+        "partOfTotalIndexingTime" : "13.3%"
+      }, {
+        "indexId" : "Trigram.Index",
+        "partOfTotalIndexingTime" : "7.3%"
+      } ],
+      "fastIndexers" : [ "HtmlTagIdIndex" ]
+    }, {
+      "providerName" : "Module 'demo'",
+      "totalNumberOfFiles" : 16,
+      "totalIndexingTime" : "15 ms",
+      "statsPerFileType" : [ {
+        "fileType" : "XML",
+        "numberOfFiles" : 3,
+        "totalFilesSize" : "7.89 kB",
+        "partOfTotalIndexingTime" : "63.6%",
+        "partOfTotalContentLoadingTime" : "10.6%"
+      }, {
+        "fileType" : "JAVA",
+        "numberOfFiles" : 7,
+        "totalFilesSize" : "5.03 kB",
+        "partOfTotalIndexingTime" : "36.4%",
+        "partOfTotalContentLoadingTime" : "68.6%"
+      }, {
+        "fileType" : "Shell Script",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "10.28 kB",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "3.2%"
+      }, {
+        "fileType" : "GitIgnore file",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "395 B",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "3.3%"
+      }, {
+        "fileType" : "textmate",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "6.73 kB",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "3.2%"
+      }, {
+        "fileType" : "Properties",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : "234 B",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "5.4%"
+      }, {
+        "fileType" : "Markdown",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : "891 B",
+        "partOfTotalIndexingTime" : "< 1%",
+        "partOfTotalContentLoadingTime" : "5.7%"
+      } ],
+      "statsPerIndexer" : [ {
+        "indexId" : "HtmlTagIdIndex",
+        "partOfTotalIndexingTime" : "36.4%"
+      }, {
+        "indexId" : "filetypes",
+        "partOfTotalIndexingTime" : "35.1%"
+      }, {
+        "indexId" : "FilenameIndex",
+        "partOfTotalIndexingTime" : "28.5%"
+      } ],
+      "fastIndexers" : [ ]
+    }, {
+      "providerName" : "Library 'Maven: ch.qos.logback:logback-classic:1.2.11'",
+      "totalNumberOfFiles" : 9,
+      "totalIndexingTime" : "5 ms",
+      "statsPerFileType" : [ {
+        "fileType" : "SQL",
+        "numberOfFiles" : 9,
+        "totalFilesSize" : "16.15 kB",
+        "partOfTotalIndexingTime" : "100.0%",
+        "partOfTotalContentLoadingTime" : "100.0%"
+      } ],
+      "statsPerIndexer" : [ ],
+      "fastIndexers" : [ ]
+    } ]
+  }
+}

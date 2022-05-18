@@ -31,6 +31,7 @@ import java.util.List;
 public class TablePreviewUI {
     private JPanel     rootPanel;
     private JPanel     listPanel;
+    private JPanel     pathPanel;
     private JTextField entityPath;
     private JTextField mapperPath;
     private JTextField servicePath;
@@ -40,6 +41,9 @@ public class TablePreviewUI {
     private JLabel     IEntityPath;
     private JTextField apiPrefix;
     private JCheckBox  createController;
+    private JTextField yApiToken;
+    private JCheckBox  yApiCheck;
+    private JTextField yApiProjectId;
 
     ListTableModel<ColumnDTO> model = new ListTableModel<>(
             new MybaitsxTableColumnInfo("javaPropertyName", false),
@@ -70,6 +74,9 @@ public class TablePreviewUI {
         pathInfo.setServicePath(servicePath.getText());
         pathInfo.setControllerPath(controllerPath.getText());
         pathInfo.setCreateController(createController.isSelected());
+        pathInfo.setYApiProjectId(yApiProjectId.getText());
+        pathInfo.setYApiCheck(yApiCheck.isSelected());
+        pathInfo.setYApiToken(yApiToken.getText());
         String apiPrefixValue = apiPrefix.getText();
         System.err.println("apiPrefixValue:"+apiPrefixValue);
         if (!apiPrefixValue.endsWith("/")) {
@@ -105,6 +112,9 @@ public class TablePreviewUI {
         generateConfig.setServicePath(servicePath.getText());
         generateConfig.setControllerPath(controllerPath.getText());
         generateConfig.setCreateController(createController.isSelected());
+        generateConfig.setYApiProjectId(yApiProjectId.getText());
+        generateConfig.setYApiToken(yApiToken.getText());
+        generateConfig.setYApiCheck(yApiCheck.isSelected());
         plusTemplatesSettings.setGenerateConfigs(generateConfig);
     }
 
@@ -187,6 +197,19 @@ public class TablePreviewUI {
             IEntityPath.setText(getPackage(generateConfig.getiEntityPath()));
             baseServicePath.setText(getPackage(generateConfig.getBaseServicePath()));
             baseControllerPath.setText(getPackage(generateConfig.getBaseControllerPath()));
+            yApiToken.setText(generateConfig.getYApiToken());
+            yApiProjectId.setText(generateConfig.getYApiProjectId());
+            if(Objects.nonNull(generateConfig.getYApiCheck())){
+                yApiCheck.setSelected(generateConfig.getYApiCheck());
+                if(generateConfig.getYApiCheck()){
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                }else {
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
+                }
+            }
+
             if (Objects.nonNull(generateConfig.getCreateController())) {
                 createController.setSelected(generateConfig.getCreateController());
                 if (generateConfig.getCreateController()) {
@@ -265,6 +288,22 @@ public class TablePreviewUI {
                     apiPrefix.setEnabled(false);
                     controllerPath.setEnabled(false);
                     controllerPath.removeMouseListener(mouseAdapter);
+                }
+                refreshGenerateConfig(project);
+            }
+        });
+
+        yApiCheck.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                JCheckBox source = (JCheckBox) e.getSource();
+                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
+                if (source.isSelected()) {
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                } else {
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
                 }
                 refreshGenerateConfig(project);
             }
