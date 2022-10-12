@@ -1,4 +1,4 @@
-package cn.mine.action;
+package cn.mine.yapi;
 
 /**
  * @author liuzhihang

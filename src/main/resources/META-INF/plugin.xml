@@ -5,6 +5,7 @@
 
     <description><![CDATA[
     Plus-Helper plugin
+    <h3 style="color:gray">Author:席豆豆 Of 路通智能<h5>
     <h2>Description:</h2>
       <h3>Built to simplify development for MyBatis-Plus</H3>
       Just design the table, you can generate CRUD of the module from its table<br>
@@ -14,15 +15,25 @@
           <li>generator mapper</li>
           <li>generator service</li>
           <li>generator controller with choice</li>
-          <li>provide mybatis generator Gui easily</li>
           <li>storage recently selected directory</li>
+          <li>provide mybatis generator Gui easily</li>
+          <li>support view and copy json from class</li>
           <li>scan and verify the BaseService.java、BaseController.java and IEntity.java files</li>
+          <li>support upload 'add'、'removeById'、'modify'、'getById'、'getList'、'getListOfPage' methods to YApi</li>
      </ul>
-      <h5 style="color:gray">Author:XDD Of HuaSheng<h5>
       ]]>
     </description>
 
     <change-notes><![CDATA[
+     <h4>1.0.16</h4>
+      <ul>
+          <li>support view and copy json from class</li>
+          <li>add tip for lose primary key when make code</li>
+      </ul>
+       <h4>1.0.15</h4>
+      <ul>
+          <li>fix YApi bugs</li>
+      </ul>
      <h4>1.0.14</h4>
       <ul>
           <li>support YApi</li>
@@ -60,11 +71,18 @@
             <add-to-group group-id="DatabaseViewPopupMenu" anchor="first"/>
         </action>
 
+        <group id="aaamyBatisTool.doc" popup="false" compact="true">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+            <action id="BatisTool.doc.editor" class="cn.mine.action.EditorAction" text="查看Json" icon="/icons/logo.png"/>
+        </group>
+
     </actions>
 
     <extensions defaultExtensionNs="com.intellij">
         <projectService id="maicaisi.TemplatesSettings"
                         serviceImplementation="cn.mine.PlusTemplatesSettings"/>
+
+        <projectService serviceImplementation="cn.mine.editor.Settings"/>
         <!-- 应用服务, 必须放在主文件,否则 XmlAndMapperIconProvider 会加载不到-->
     </extensions>
 

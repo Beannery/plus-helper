@@ -110,6 +110,9 @@ public class MybatisGeneratorMainAction extends AnAction {
                     columnDTO.setJavaType(FieldTypeEnum.getJavaType(columnDTO.getTypeName()));
                 }
             }
+        }else {
+            Messages.showInfoMessage(project, "该表无主键，请设置主键后重试", "提示");
+            return;
         }
         String modelName = StringUtil.replaceFirstToUpperCaseCamelHumps(dbTable.getName());
         ModelDTO modelDTO = new ModelDTO();

@@ -1,5 +1,6 @@
 package cn.mine.yapi;
 
+import cn.mine.editor.EDocViewData;
 import org.apache.velocity.VelocityContext;
 import org.apache.velocity.app.VelocityEngine;
 import org.apache.velocity.runtime.RuntimeConstants;
@@ -31,7 +32,7 @@ public class VelocityUtils {
         engine.init(props);
     }
 
-    public static String convert(String template, DocViewData data) {
+    public static String convert(String template, EDocViewData data) {
 
 
         StringWriter writer = new StringWriter();

@@ -14,7 +14,6 @@ import com.intellij.openapi.project.Project;
 import com.intellij.openapi.ui.DialogWrapper;
 import com.intellij.openapi.ui.Messages;
 import com.intellij.openapi.vfs.VirtualFileManager;
-import com.intellij.ui.components.JBLoadingPanel;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.jetbrains.annotations.Nullable;
@@ -22,7 +21,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import javax.swing.*;
-import java.awt.*;
 import java.lang.reflect.Type;
 import java.util.*;
 import java.util.List;
@@ -73,13 +71,6 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
 
     @Override
     protected void doOKAction() {
-        //PlusProgressLoading plusProgressLoading = new PlusProgressLoading();
-        //plusProgressLoading.createLoadingDecorator("正在生成代码");
-        //plusProgressLoading.startLoading();
-
-        //plusLoadingPanel = new PlusLoadingPanel(tablePreviewUI.getRootPanel().getLayout(), this::doOKAction);
-        //plusLoadingPanel.setLoadingText("正在生成代码");
-        //plusLoadingPanel.startLoading();
         PathInfo pathInfo = tablePreviewUI.buildDomainInfo();
         System.err.println("pathInfo:" + JsonUtil.obj2Json(pathInfo));
         if (StringUtils.isEmpty(pathInfo.getEntityPath())) {
@@ -124,17 +115,11 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         mybatisGenerate(modelDTO);
         VirtualFileManager.getInstance().refreshWithoutFileWatcher(true);
         dispose();
-        //plusLoadingPanel.setLoadingText("正在生上传接口");
-        //plusLoadingPanel.startLoading();
-        //plusProgressLoading.createLoadingDecorator("正在生上传接口");
-        //plusProgressLoading.startLoading();
         if(pathInfo.getYApiCheck()&&pathInfo.getCreateController()){
             upload2YApi(modelDTO);
+            ToastNotification toastNotification = new ToastNotification(modelDTO.getPathName());
+            toastNotification.notify(project);
         }
-        //plusProgressLoading.stopLoading();
-        //plusLoadingPanel.stopLoading();
-        ToastNotification toastNotification = new ToastNotification(modelDTO.getPathName());
-        toastNotification.notify(project);
     }
 
     private void uploadAdd(ModelDTO modelDTO, GenerateConfig generateConfig, Long catId) {
@@ -147,15 +132,6 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         docView.setName("增");
         docView.setPath(modelDTO.getApiPrefix()+modelDTO.getPathName() + "/add");
         docView.setMethod("POST");
-        //List<ColumnDTO> tableColumnList = modelDTO.getTable().getTableColumnList();
-        //List<Param> reqParamList = new ArrayList<>();
-        //tableColumnList.forEach(columnDTO -> {
-        //    Param param = new Param();
-        //    param.setName(columnDTO.getFieldName());
-        //    param.setDesc(columnDTO.getComment());
-        //    reqParamList.add(param);
-        //});
-        //docView.setReqParamList(reqParamList);
         List<Header> headerList = getJsonHeaderList();
         docView.setHeaderList(headerList);
 
@@ -186,10 +162,9 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Body body = new Body();
             body.setName(columnDTO.getFieldName());
             body.setDesc(columnDTO.getComment());
+            body.setType(columnDTO.getJavaType().toLowerCase(Locale.ROOT));
             bodyList.add(body);
         });
-        //docView.getRespRootBody().setChildList(bodyList);
-        //save.setResBody(buildJsonSchema(docView.getRespRootBody().getChildList()));
         save.setTitle(docView.getName());
         save.setReqBodyIsJsonSchema(true);
         docView.getReqRootBody().setChildList(bodyList);
@@ -232,6 +207,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Body body = new Body();
             body.setName(columnDTO.getFieldName());
             body.setDesc(columnDTO.getComment());
+            body.setType(columnDTO.getJavaType().toLowerCase(Locale.ROOT));
             bodyList.add(body);
         });
         save.setTitle(docView.getName());
@@ -296,6 +272,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Body body = new Body();
             body.setName(columnDTO.getFieldName());
             body.setDesc(columnDTO.getComment());
+            body.setType(columnDTO.getJavaType().toLowerCase());
             bodyList.add(body);
         });
 
@@ -303,15 +280,18 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         Body codeBody = new Body();
         codeBody.setName("code");
         codeBody.setDesc("状态码");
+        codeBody.setType("string");
         Body msgBody = new Body();
         msgBody.setName("msg");
         msgBody.setDesc("提示信息");
+        msgBody.setType("string");
         Body dataBody = new Body();
         dataBody.setName("data");
         dataBody.setDesc("返回体");
         Body countBody = new Body();
         countBody.setName("count");
         countBody.setDesc("记录数");
+        countBody.setType("integer");
         parentBodyList.add(countBody);
         dataBody.setChildList(bodyList);
         parentBodyList.add(codeBody);
@@ -347,7 +327,6 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         docView.setReqParamList(reqParamList);
         List<Header> headerList = getJsonHeaderList();
         docView.setHeaderList(headerList);
-
         save.setMethod(docView.getMethod());
         save.setPath(docView.getPath());
         save.setReqBodyType(docView.getReqExampleType());
@@ -372,13 +351,35 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Body body = new Body();
             body.setName(columnDTO.getFieldName());
             body.setDesc(columnDTO.getComment());
+            body.setType(columnDTO.getJavaType().toLowerCase());
             bodyList.add(body);
         });
-        docView.getRespRootBody().setChildList(bodyList);
+    
+        List<Body> parentBodyList=new ArrayList<>();
+        Body codeBody = new Body();
+        codeBody.setName("code");
+        codeBody.setDesc("状态码");
+        codeBody.setType("string");
+        Body msgBody = new Body();
+        msgBody.setName("msg");
+        msgBody.setDesc("提示信息");
+        msgBody.setType("string");
+        Body dataBody = new Body();
+        dataBody.setName("data");
+        dataBody.setDesc("返回体");
+        Body countBody = new Body();
+        countBody.setName("count");
+        countBody.setDesc("记录数");
+        countBody.setType("integer");
+        parentBodyList.add(countBody);
+        dataBody.setChildList(bodyList);
+        parentBodyList.add(codeBody);
+        parentBodyList.add(msgBody);
+        parentBodyList.add(dataBody);
+        docView.getRespRootBody().setChildList(parentBodyList);
         save.setResBody(buildJsonSchema(docView.getRespRootBody().getChildList()));
         save.setTitle(docView.getName());
         uploadApi(save);
-
     }
 
     private void uploadRemoveById(ModelDTO modelDTO, GenerateConfig generateConfig, Long catId) {
@@ -408,6 +409,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
                 Body body = new Body();
                 body.setName(columnDTO.getFieldName());
                 body.setDesc(columnDTO.getComment());
+                body.setType(columnDTO.getJavaType().toLowerCase());
                 bodyList.add(body);
             }
         });
@@ -456,12 +458,10 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             param.setDesc(columnDTO.getComment());
             reqParamList.add(param);
         });
-
-
+        
         docView.setReqParamList(reqParamList);
         List<Header> headerList = getJsonHeaderList();
         docView.setHeaderList(headerList);
-
         save.setMethod(docView.getMethod());
         save.setPath(docView.getPath());
         save.setReqBodyType(docView.getReqExampleType());
@@ -470,9 +470,7 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         save.setReqHeaders(buildReqHeaders(docView.getHeaderList()));
         save.setReqQuery(buildReqQuery(docView.getReqParamList()));
         save.setResBodyType("json");
-
-
-
+        
         //Explain: 这是data
         List<Body> bodyList = new ArrayList<>();
         tableColumnList.forEach(columnDTO -> {
@@ -489,27 +487,33 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Body body = new Body();
             body.setName(columnDTO.getFieldName());
             body.setDesc(columnDTO.getComment());
+            body.setType(columnDTO.getJavaType().toLowerCase(Locale.ROOT));
             bodyList.add(body);
         });
         List<Body> parentBodyList=new ArrayList<>();
         Body codeBody = new Body();
         codeBody.setName("code");
         codeBody.setDesc("状态码");
+        codeBody.setType("string");
         Body msgBody = new Body();
         msgBody.setName("msg");
         msgBody.setDesc("提示信息");
+        msgBody.setType("string");
         Body dataBody = new Body();
         dataBody.setName("data");
         dataBody.setDesc("返回体");
         Body countBody = new Body();
         countBody.setName("count");
         countBody.setDesc("记录数");
+        codeBody.setType("integer");
         Body pageBody = new Body();
         pageBody.setName("pages");
         pageBody.setDesc("总页数");
+        pageBody.setType("integer");
         Body currentBody = new Body();
         currentBody.setName("current");
         currentBody.setDesc("当前页数");
+        currentBody.setType("integer");
         parentBodyList.add(countBody);
         parentBodyList.add(pageBody);
         parentBodyList.add(currentBody);
@@ -521,7 +525,6 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
         save.setResBody(buildJsonSchema(docView.getRespRootBody().getChildList()));
         save.setTitle(docView.getName());
         uploadApi(save);
-
     }
 
     private void uploadApi(YapiSave save){

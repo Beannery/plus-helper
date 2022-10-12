@@ -1,6 +1,5 @@
-package cn.mine.action;
+package cn.mine.yapi;
 
-import cn.mine.yapi.Header;
 import org.jetbrains.annotations.NotNull;
 
 /**

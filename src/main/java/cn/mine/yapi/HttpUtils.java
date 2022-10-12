@@ -1,4 +1,4 @@
-package cn.mine.action;
+package cn.mine.yapi;
 
 import org.apache.http.Header;
 import org.apache.http.HttpResponse;
