@@ -56,16 +56,16 @@ public class PlusTemplatesSettings implements PersistentStateComponent<PlusTempl
         if(Objects.isNull(generateConfigs)){
             generateConfigs=new GenerateConfig();
         }
-        if(StringUtil.isBlank(generateConfigs.getControllerPath())){
+        if(StringUtils.isBlank(generateConfigs.getControllerPath())){
             generateConfigs.setControllerPath(emptyString);
         }
-        if(StringUtil.isBlank(generateConfigs.getEntityPath())){
+        if(StringUtils.isBlank(generateConfigs.getEntityPath())){
             generateConfigs.setEntityPath(emptyString);
         }
-        if(StringUtil.isBlank(generateConfigs.getMapperPath())){
+        if(StringUtils.isBlank(generateConfigs.getMapperPath())){
             generateConfigs.setMapperPath(emptyString);
         }
-        if(StringUtil.isBlank(generateConfigs.getServicePath())){
+        if(StringUtils.isBlank(generateConfigs.getServicePath())){
             generateConfigs.setServicePath(emptyString);
         }
         return generateConfigs;

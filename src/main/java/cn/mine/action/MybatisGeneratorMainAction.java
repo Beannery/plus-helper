@@ -103,7 +103,7 @@ public class MybatisGeneratorMainAction extends AnAction {
                     if (columnName.equals(columnDTO.getColumnName())) {
                         columnDTO.setPrimaryKey(true);
                     }
-                    String camelHump = StringUtil.underlineToCamelHumps(columnDTO.getColumnName());
+                    String camelHump = StringUtils.underlineToCamelHumps(columnDTO.getColumnName());
                     columnDTO.setFieldName(camelHump);
                     String fieldString = FieldTypeEnum.getFieldString(columnDTO.getTypeName(), columnDTO.getFieldName());
                     columnDTO.setFieldDeclaration(fieldString);
@@ -114,7 +114,7 @@ public class MybatisGeneratorMainAction extends AnAction {
             Messages.showInfoMessage(project, "该表无主键，请设置主键后重试", "提示");
             return;
         }
-        String modelName = StringUtil.replaceFirstToUpperCaseCamelHumps(dbTable.getName());
+        String modelName = StringUtils.replaceFirstToUpperCaseCamelHumps(dbTable.getName());
         ModelDTO modelDTO = new ModelDTO();
         modelDTO.setModelName(modelName);
         TableDTO tableDTO = new TableDTO();

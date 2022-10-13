@@ -5,9 +5,9 @@
 
     <description><![CDATA[
     Plus-Helper plugin
-    <h3 style="color:gray">Author:席豆豆 Of 路通智能<h5>
+    <h5 style="color:gray">Author:席豆豆 of 路通智能<h5>
     <h2>Description:</h2>
-      <h3>Built to simplify development for MyBatis-Plus</H3>
+      <h3>Built to simplify development for MyBatis-Plus</h3>
       Just design the table, you can generate CRUD of the module from its table<br>
       <h2>Features:</h2>
      <ul>
@@ -32,7 +32,7 @@
       </ul>
        <h4>1.0.15</h4>
       <ul>
-          <li>fix YApi bugs</li>
+          <li>fix bugs of yapi </li>
       </ul>
      <h4>1.0.14</h4>
       <ul>

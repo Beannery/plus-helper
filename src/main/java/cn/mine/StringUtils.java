@@ -7,7 +7,7 @@ import java.util.Locale;
  * @author :XDD
  * @ date : 2020/9/9 15:07
  */
-public class StringUtil {
+public class StringUtils {
 
     /**
      * 是否为空
