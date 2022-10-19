@@ -23,13 +23,23 @@ public class GenerateConfig {
     private String apiPrefix;
 
     private Boolean createController;
+    
+    private Boolean createEntity;
 
     private String yApiProjectId;
 
     private String yApiToken;
 
     private Boolean yApiCheck;
-
+    
+    public Boolean getCreateEntity() {
+        return createEntity;
+    }
+    
+    public void setCreateEntity(Boolean createEntity) {
+        this.createEntity = createEntity;
+    }
+    
     public String getYApiProjectId() {
         return yApiProjectId;
     }

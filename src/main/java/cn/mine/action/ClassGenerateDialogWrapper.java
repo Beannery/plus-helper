@@ -77,6 +77,17 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             Messages.showMessageDialog("请填入Entity Path", "提示", Messages.getWarningIcon());
             return;
         }
+        
+        if(pathInfo.getCreateEntity()){
+            System.err.println("生成文件之前：" + JsonUtil.obj2Json(modelDTO));
+            // ent
+            generateCodeUtil.writeFile(project, modelDTO.getGenerateConfig().getEntityPath(), modelDTO.getEntityName() + ".java", "domain/orm/entity.ftl", modelDTO);
+            ToastNotification4Ent toastNotification4Ent = new ToastNotification4Ent(modelDTO.getPathName());
+            toastNotification4Ent.notify(project);
+            dispose();
+            return;
+        }
+        
         if (StringUtils.isEmpty(pathInfo.getMapperPath())) {
             Messages.showMessageDialog("请填入Mapper Path", "提示", Messages.getWarningIcon());
             return;

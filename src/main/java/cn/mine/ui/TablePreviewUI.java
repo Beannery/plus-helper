@@ -44,7 +44,8 @@ public class TablePreviewUI {
     private JTextField yApiToken;
     private JCheckBox  yApiCheck;
     private JTextField yApiProjectId;
-
+    private JCheckBox createEntity;
+    
     ListTableModel<ColumnDTO> model = new ListTableModel<>(
             new MybaitsxTableColumnInfo("javaPropertyName", false),
             new MybaitsxTableColumnInfo("javaType", false),
@@ -74,6 +75,7 @@ public class TablePreviewUI {
         pathInfo.setServicePath(servicePath.getText());
         pathInfo.setControllerPath(controllerPath.getText());
         pathInfo.setCreateController(createController.isSelected());
+        pathInfo.setCreateEntity(createEntity.isSelected());
         pathInfo.setYApiProjectId(yApiProjectId.getText());
         pathInfo.setYApiCheck(yApiCheck.isSelected());
         pathInfo.setYApiToken(yApiToken.getText());
@@ -112,6 +114,7 @@ public class TablePreviewUI {
         generateConfig.setServicePath(servicePath.getText());
         generateConfig.setControllerPath(controllerPath.getText());
         generateConfig.setCreateController(createController.isSelected());
+        generateConfig.setCreateEntity(createEntity.isSelected());
         generateConfig.setYApiProjectId(yApiProjectId.getText());
         generateConfig.setYApiToken(yApiToken.getText());
         generateConfig.setYApiCheck(yApiCheck.isSelected());
@@ -174,7 +177,7 @@ public class TablePreviewUI {
 
     public void fillDataNew(Project project, List<ColumnDTO> dbTables, GenerateConfig generateConfig) {
 
-        MouseAdapter mouseAdapter = new MouseAdapter() {
+        MouseAdapter controllerPathMouseAdapter = new MouseAdapter() {
             @Override
             public void mouseClicked(MouseEvent e) {
                 FileChooserComponent component = FileChooserComponent.getInstance(project);
@@ -186,8 +189,126 @@ public class TablePreviewUI {
                 }
             }
         };
-
-
+    
+        
+    
+        MouseAdapter entityPathMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                FileChooserComponent component = FileChooserComponent.getInstance(project);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
+                if (null != virtualFile) {
+                    entityPath.setText(virtualFile.getPath());
+                    refreshGenerateConfig(project);
+                }
+            }
+        };
+    
+        MouseAdapter mapperPathMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                FileChooserComponent component = FileChooserComponent.getInstance(project);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
+                if (null != virtualFile) {
+                    mapperPath.setText(virtualFile.getPath());
+                    refreshGenerateConfig(project);
+                }
+            }
+        };
+    
+        MouseAdapter servicePathMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                FileChooserComponent component = FileChooserComponent.getInstance(project);
+                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
+                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
+                if (null != virtualFile) {
+                    servicePath.setText(virtualFile.getPath());
+                    refreshGenerateConfig(project);
+                }
+            }
+        };
+    
+        MouseAdapter createControllerMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                JCheckBox source = (JCheckBox) e.getSource();
+                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
+                if (source.isSelected()) {
+                    apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
+                    controllerPath.setEnabled(true);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
+                
+                } else {
+                    apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
+                    controllerPath.setEnabled(false);
+                    controllerPath.removeMouseListener(controllerPathMouseAdapter);
+                }
+                refreshGenerateConfig(project);
+            }
+        };
+    
+        MouseAdapter yApiCheckMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                JCheckBox source = (JCheckBox) e.getSource();
+                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
+                if (source.isSelected()) {
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                } else {
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
+                }
+                refreshGenerateConfig(project);
+            }
+        };
+    
+        MouseAdapter createEntityMouseAdapter = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                JCheckBox source = (JCheckBox) e.getSource();
+                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
+                if (!source.isSelected()) {
+                    apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
+                    controllerPath.setEnabled(true);
+                    mapperPath.setEnabled(true);
+                    servicePath.setEnabled(true);
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                    createController.setEnabled(true);
+                    yApiCheck.setEnabled(true);
+                    mapperPath.addMouseListener(mapperPathMouseAdapter);
+                    servicePath.addMouseListener(servicePathMouseAdapter);
+                    createController.addMouseListener(createControllerMouseAdapter);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
+                    yApiCheck.addMouseListener(yApiCheckMouseAdapter);
+                } else {
+                    apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
+                    controllerPath.setEnabled(false);
+                    mapperPath.setEnabled(false);
+                    servicePath.setEnabled(false);
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
+                    createController.setEnabled(false);
+                    yApiCheck.setEnabled(false);
+                    mapperPath.removeMouseListener(mapperPathMouseAdapter);
+                    servicePath.removeMouseListener(servicePathMouseAdapter);
+                    createController.removeMouseListener(createControllerMouseAdapter);
+                    controllerPath.removeMouseListener(controllerPathMouseAdapter);
+                    yApiCheck.removeMouseListener(yApiCheckMouseAdapter);
+                }
+                refreshGenerateConfig(project);
+            }
+        };
+    
+    
         if (Objects.nonNull(generateConfig)) {
             apiPrefix.setText(generateConfig.getApiPrefix());
             entityPath.setText(generateConfig.getEntityPath());
@@ -214,100 +335,90 @@ public class TablePreviewUI {
                 createController.setSelected(generateConfig.getCreateController());
                 if (generateConfig.getCreateController()) {
                     apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
                     controllerPath.setEnabled(true);
-                    controllerPath.addMouseListener(mouseAdapter);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
                 } else {
                     apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
                     controllerPath.setEnabled(false);
                 }
             }else {
                 boolean selected = createController.isSelected();
                 if(selected){
                     apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
                     controllerPath.setEnabled(true);
-                    controllerPath.addMouseListener(mouseAdapter);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
+                }else {
+                    apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
+                    controllerPath.setEnabled(false);
+                }
+               
+            }
+    
+            if (Objects.nonNull(generateConfig.getCreateEntity())) {
+                createEntity.setSelected(generateConfig.getCreateEntity());
+                if (!generateConfig.getCreateEntity()) {
+                    apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
+                    controllerPath.setEnabled(true);
+                    mapperPath.setEnabled(true);
+                    servicePath.setEnabled(true);
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                    createController.setEnabled(true);
+                    yApiCheck.setEnabled(true);
+                    mapperPath.addMouseListener(mapperPathMouseAdapter);
+                    servicePath.addMouseListener(servicePathMouseAdapter);
+                    createController.addMouseListener(createControllerMouseAdapter);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
+                    yApiCheck.addMouseListener(yApiCheckMouseAdapter);
+                } else {
+                    apiPrefix.setEditable(false);
+                    yApiCheck.setEnabled(false);
+                    createController.setEnabled(false);
+                    apiPrefix.setEnabled(false);
+                    controllerPath.setEnabled(false);
+                    mapperPath.setEnabled(false);
+                    servicePath.setEnabled(false);
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
+                }
+            }else {
+                boolean selected = createEntity.isSelected();
+                if(!selected){
+                    apiPrefix.setEditable(true);
+                    apiPrefix.setEnabled(true);
+                    controllerPath.setEnabled(true);
+                    mapperPath.setEnabled(true);
+                    servicePath.setEnabled(true);
+                    yApiToken.setEnabled(true);
+                    yApiProjectId.setEnabled(true);
+                    createController.setEnabled(true);
+                    yApiCheck.setEnabled(true);
+                    mapperPath.addMouseListener(mapperPathMouseAdapter);
+                    servicePath.addMouseListener(servicePathMouseAdapter);
+                    createController.addMouseListener(createControllerMouseAdapter);
+                    controllerPath.addMouseListener(controllerPathMouseAdapter);
+                    yApiCheck.addMouseListener(yApiCheckMouseAdapter);
+                }else {
+                    apiPrefix.setEditable(false);
+                    apiPrefix.setEnabled(false);
+                    controllerPath.setEnabled(false);
+                    mapperPath.setEnabled(false);
+                    servicePath.setEnabled(false);
+                    yApiToken.setEnabled(false);
+                    yApiProjectId.setEnabled(false);
+                    createController.setEnabled(false);
+                    yApiCheck.setEnabled(false);
                 }
             }
         }
         refreshTableNamesNew(dbTables);
-
-        entityPath.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mouseClicked(MouseEvent e) {
-                FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
-                if (null != virtualFile) {
-                    entityPath.setText(virtualFile.getPath());
-                    refreshGenerateConfig(project);
-                }
-            }
-        });
-
-
-        mapperPath.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mouseClicked(MouseEvent e) {
-                FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
-                if (null != virtualFile) {
-                    mapperPath.setText(virtualFile.getPath());
-                    refreshGenerateConfig(project);
-                }
-            }
-        });
-
-
-        servicePath.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mouseClicked(MouseEvent e) {
-                FileChooserComponent component = FileChooserComponent.getInstance(project);
-                VirtualFile baseDir = project.getWorkspaceFile().getParent().getParent();
-                VirtualFile virtualFile = component.showFolderSelectionDialog("选择生成目录", baseDir);
-                if (null != virtualFile) {
-                    servicePath.setText(virtualFile.getPath());
-                    refreshGenerateConfig(project);
-                }
-            }
-        });
-
-        createController.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mouseClicked(MouseEvent e) {
-                JCheckBox source = (JCheckBox) e.getSource();
-                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
-                if (source.isSelected()) {
-                    apiPrefix.setEditable(true);
-                    apiPrefix.setEnabled(true);
-                    controllerPath.setEnabled(true);
-                    controllerPath.addMouseListener(mouseAdapter);
-
-                } else {
-                    apiPrefix.setEditable(false);
-                    apiPrefix.setEnabled(false);
-                    controllerPath.setEnabled(false);
-                    controllerPath.removeMouseListener(mouseAdapter);
-                }
-                refreshGenerateConfig(project);
-            }
-        });
-
-        yApiCheck.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mouseClicked(MouseEvent e) {
-                JCheckBox source = (JCheckBox) e.getSource();
-                System.err.println("mouseClicked>>>>>>>>>>>:" + source.isSelected());
-                if (source.isSelected()) {
-                    yApiToken.setEnabled(true);
-                    yApiProjectId.setEnabled(true);
-                } else {
-                    yApiToken.setEnabled(false);
-                    yApiProjectId.setEnabled(false);
-                }
-                refreshGenerateConfig(project);
-            }
-        });
+        entityPath.addMouseListener(entityPathMouseAdapter);
+        createEntity.addMouseListener(createEntityMouseAdapter);
     }
 
 

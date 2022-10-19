@@ -5,7 +5,7 @@
 
     <description><![CDATA[
     Plus-Helper plugin
-    <h5 style="color:gray">Author:席豆豆 of 路通智能<h5>
+    <h4 style="color:gray">Author:席豆豆 of 路通智能<h4>
     <h2>Description:</h2>
       <h3>Built to simplify development for MyBatis-Plus</h3>
       Just design the table, you can generate CRUD of the module from its table<br>
@@ -25,6 +25,16 @@
     </description>
 
     <change-notes><![CDATA[
+
+    <h4>1.0.18</h4>
+      <ul>
+          <li>support generator entity only</li>
+      </ul>
+
+    <h4>1.0.17</h4>
+      <ul>
+          <li>fix some bugs </li>
+      </ul>
      <h4>1.0.16</h4>
       <ul>
           <li>support view and copy json from class</li>
@@ -62,6 +72,7 @@
     </change-notes>
     <depends>com.intellij.database</depends>
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
     <!-- support aliases -->
     <idea-version since-build="201.0"/>
     <actions>
@@ -73,7 +84,7 @@
 
         <group id="aaamyBatisTool.doc" popup="false" compact="true">
             <add-to-group group-id="EditorPopupMenu" anchor="first"/>
-            <action id="BatisTool.doc.editor" class="cn.mine.action.EditorAction" text="查看Json" icon="/icons/logo.png"/>
+            <action id="BatisTool.doc.editor" class="cn.mine.action.EditorAction" text="Cat Json" icon="/icons/logo.png"/>
         </group>
 
     </actions>
