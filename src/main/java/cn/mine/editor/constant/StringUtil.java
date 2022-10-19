@@ -9,10 +9,11 @@ import java.util.Arrays;
 public class StringUtil {
 	
 	public static Boolean contains(String targetString,String... strings){
-		return Arrays.asList(strings).contains(targetString);
+		return Arrays.stream(strings).anyMatch(targetString::contains);
+		
 	}
 	
 	public static Boolean endWith(String targetString,String... strings ){
-		return Arrays.stream(strings).anyMatch(p->p.endsWith(targetString));
+		return Arrays.stream(strings).anyMatch(targetString::endsWith);
 	}
 }
