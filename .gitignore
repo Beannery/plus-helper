@@ -2,3 +2,5 @@
 /gradlew.bat
 /.idea/
 /.gradle/
+/build/
+/idea-sandbox/

@@ -1,7 +1,7 @@
 <idea-plugin require-restart="false">
     <id>xdd-idea-plugin-plus-helper</id>
     <name>Plus-Helper</name>
-    <vendor email="1205628820@qq.com"/>
+    <vendor email="dovving@163.com"/>
 
     <description><![CDATA[
     Plus-Helper plugin
@@ -25,6 +25,12 @@
     </description>
 
     <change-notes><![CDATA[
+
+       <h4>1.0.19</h4>
+
+      <ul>
+          <li>update plugin,compatible with high version IDEA </li>
+      </ul>
 
     <h4>1.0.18</h4>
       <ul>
@@ -74,7 +80,7 @@
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.modules.java</depends>
     <!-- support aliases -->
-    <idea-version since-build="201.0"/>
+    <idea-version since-build="231.9392.1" until-build="231.9392.1"/>
     <actions>
         <!-- Add your actions here -->
         <action id="aaamyBatisToolHelper" class="cn.mine.action.MybatisGeneratorMainAction"

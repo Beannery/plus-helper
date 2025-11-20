@@ -9,7 +9,7 @@ import com.intellij.notification.Notifications;
  */
 public class PopToastNotification extends Notification {
     public PopToastNotification(String msg) {
-        super(Notifications.SYSTEM_MESSAGES_GROUP_ID, "提示", msg,
+        super( "提示", msg,
                 NotificationType.INFORMATION);
     }
 }

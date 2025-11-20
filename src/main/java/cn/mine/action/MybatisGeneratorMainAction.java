@@ -89,8 +89,8 @@ public class MybatisGeneratorMainAction extends AnAction {
             columnDTO.setColumnName(column.getName());
             columnDTO.setComment(column.getComment());
             columnDTO.setDefaultValue(column.getDefault());
-            columnDTO.setColumnLength(column.getDataType().size);
-            columnDTO.setTypeName(column.getDataType().typeName);
+            columnDTO.setColumnLength(column.getDasType().toDataType().size);
+            columnDTO.setTypeName(column.getDasType().toDataType().typeName);
             columnList.add(columnDTO);
         }
         DasTableKey primaryKey = DasUtil.getPrimaryKey(dbTable);
