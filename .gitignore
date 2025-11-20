@@ -4,4 +4,4 @@
 /.gradle/
 /build/
 /idea-sandbox/
-/gradle/
+/gradle/wrapper/*.zip
