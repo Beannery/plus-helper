@@ -30,7 +30,6 @@ public class PlusLoadingPanel extends JPanel {
 
   public PlusLoadingPanel(@Nullable LayoutManager manager, @NotNull Disposable parent, int startDelayMs) {
     this(manager, panel -> new LoadingDecorator(panel, parent, startDelayMs) {
-      @Override
       protected NonOpaquePanel customizeLoadingLayer(JPanel parent, JLabel text, AsyncProcessIcon icon) {
         final NonOpaquePanel panel = super.customizeLoadingLayer(parent, text, icon);
         customizeStatusText(text);

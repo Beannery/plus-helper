@@ -4,7 +4,7 @@ plugins {
 }
 
 group 'xdd.idea.plugin'
-version '1.0.19'
+version '1.0.21'
 
 sourceCompatibility = 17
 
@@ -32,7 +32,10 @@ intellij {
     updateSinceUntilBuild = false
     sameSinceUntilBuild = false
 }
-JavaVersion.VERSION_11
+tasks.named('buildSearchableOptions') {
+    enabled = false
+}
+
 
 tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
@@ -41,5 +44,6 @@ tasks.withType(JavaCompile) {
 tasks.withType(Javadoc) {
     options.encoding = 'UTF-8'
 }
+
 
 

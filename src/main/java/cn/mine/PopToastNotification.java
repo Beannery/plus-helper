@@ -9,7 +9,7 @@ import com.intellij.notification.Notifications;
  */
 public class PopToastNotification extends Notification {
     public PopToastNotification(String msg) {
-        super( "提示", msg,
+        super( "DatabaseViewPopupMenu", msg,
                 NotificationType.INFORMATION);
     }
 }

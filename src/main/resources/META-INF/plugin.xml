@@ -1,30 +1,35 @@
 <idea-plugin require-restart="false">
     <id>xdd-idea-plugin-plus-helper</id>
     <name>Plus-Helper</name>
-    <vendor email="dovving@163.com"/>
+    <vendor>席豆豆</vendor>
 
-    <description><![CDATA[
-    Plus-Helper plugin
-    <h4 style="color:gray">Author:席豆豆 of 路通智能<h4>
-    <h2>Description:</h2>
-      <h3>Built to simplify development for MyBatis-Plus</h3>
-      Just design the table, you can generate CRUD of the module from its table<br>
-      <h2>Features:</h2>
-     <ul>
-          <li>generator entity</li>
-          <li>generator mapper</li>
-          <li>generator service</li>
-          <li>generator controller with choice</li>
-          <li>storage recently selected directory</li>
-          <li>provide mybatis generator Gui easily</li>
-          <li>support view and copy json from class</li>
-          <li>scan and verify the BaseService.java、BaseController.java and IEntity.java files</li>
-          <li>support upload 'add'、'removeById'、'modify'、'getById'、'getList'、'getListOfPage' methods to YApi</li>
-     </ul>
-      ]]>
-    </description>
+    <description><![CDATA[Built to simplify development for MyBatis-Plus. Just design the table, you can generate CRUD of the module from its table.<br>
+    <h4 style="color:gray">Author: 席豆豆 of 路通智能</h4>
+    <h2>Features:</h2>
+    <ul>
+          <li>Generator entity</li>
+          <li>Generator mapper</li>
+          <li>Generator service</li>
+          <li>Generator controller with choice</li>
+          <li>Storage recently selected directory</li>
+          <li>Provide MyBatis generator GUI easily</li>
+          <li>Support view and copy JSON from class</li>
+          <li>Scan and verify the BaseService.java, BaseController.java and IEntity.java files</li>
+          <li>Support upload 'add', 'removeById', 'modify', 'getById', 'getList', 'getListOfPage' methods to YApi</li>
+    </ul>
+    ]]></description>
 
-    <change-notes><![CDATA[
+    <change-notes><![CDATA[<h4>1.0.21</h4>
+
+      <ul>
+          <li>Optimize the user experience</li>
+      </ul>
+
+       <h4>1.0.20</h4>
+
+      <ul>
+          <li>Compatible with high version IDEA 2025 </li>
+      </ul>
 
        <h4>1.0.19</h4>
 
@@ -80,12 +85,13 @@
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.modules.java</depends>
     <!-- support aliases -->
-    <idea-version since-build="231.9392.1" until-build="231.9392.1"/>
+    <idea-version since-build="231.*" until-build="252.*" />
     <actions>
         <!-- Add your actions here -->
         <action id="aaamyBatisToolHelper" class="cn.mine.action.MybatisGeneratorMainAction"
                 text="MakeCode" description="Plus-helper" icon="/icons/logo.png">
             <add-to-group group-id="DatabaseViewPopupMenu" anchor="first"/>
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
         </action>
 
         <group id="aaamyBatisTool.doc" popup="false" compact="true">

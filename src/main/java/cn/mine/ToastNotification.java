@@ -9,7 +9,7 @@ import com.intellij.notification.Notifications;
  */
 public class ToastNotification extends Notification {
     public ToastNotification(String modelName) {
-        super( "成功提示", modelName+"模块的相关代码已生成，相关接口已成功上传至YApi",
+        super( "DatabaseViewPopupMenu", modelName+"模块的相关代码已生成，相关接口已成功上传至YApi",
                 NotificationType.INFORMATION);
 
     }

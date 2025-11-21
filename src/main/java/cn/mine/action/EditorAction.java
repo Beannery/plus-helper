@@ -19,6 +19,18 @@ import org.jetbrains.annotations.NotNull;
  */
 public class EditorAction extends AnAction {
 
+
+    /**
+     * 【核心修复】
+     * 指定 update 方法在后台线程 (BGT) 执行。
+     * 2025 版本中，涉及 Editor 解析、PSI 遍历（CustomPsiUtils 里的逻辑）必须在此线程模型下运行，
+     * 否则 e.getData(CommonDataKeys.PSI_FILE) 可能返回 null，或者 PSI 访问受限。
+     */
+    @Override
+    public @NotNull ActionUpdateThread getActionUpdateThread() {
+        return ActionUpdateThread.BGT;
+    }
+
     @Override
     public void actionPerformed(AnActionEvent e) {
 
@@ -43,7 +55,6 @@ public class EditorAction extends AnAction {
         PsiMethod targetMethod = CustomPsiUtils.getTargetMethod(editor, psiFile);
         if (targetMethod == null) {
             System.err.println("targetMethod为空");
-            ParamDocEditorForm.getInstance(project, psiFile, editor, targetClass).popup();
         }
 
     }
@@ -56,43 +67,54 @@ public class EditorAction extends AnAction {
      */
     @Override
     public void update(@NotNull AnActionEvent e) {
-
-        Project project = e.getData(PlatformDataKeys.PROJECT);
-        PsiFile psiFile = e.getData(CommonDataKeys.PSI_FILE);
-        Editor editor = e.getData(CommonDataKeys.EDITOR);
-
         Presentation presentation = e.getPresentation();
+        Project project = e.getData(PlatformDataKeys.PROJECT);
+        Editor editor = e.getData(CommonDataKeys.EDITOR);
+        PsiFile psiFile = e.getData(CommonDataKeys.PSI_FILE);
 
-        if (editor == null || project == null || psiFile == null || DumbService.isDumb(project)) {
+        // 1. 基础数据校验
+        if (project == null || editor == null || psiFile == null) {
             presentation.setEnabledAndVisible(false);
             return;
         }
 
+        // 2. 索引检查 (DumbService)
+        // 在 BGT 中调用 isDumb 是安全的，如果处于索引中，通常无法准确解析 PSI，所以直接隐藏
+        if (DumbService.isDumb(project)) {
+            presentation.setEnabledAndVisible(false);
+            return;
+        }
 
+        // 3. 获取目标类 (耗时操作，现在在后台线程安全执行)
         PsiClass targetClass = CustomPsiUtils.getTargetClass(editor, psiFile);
 
+        // 校验类类型：排除 null、注解、枚举
         if (targetClass == null || targetClass.isAnnotationType() || targetClass.isEnum()) {
             presentation.setEnabledAndVisible(false);
             return;
         }
 
+        // 4. 获取目标方法
         PsiMethod targetMethod = CustomPsiUtils.getTargetMethod(editor, psiFile);
 
-        // 当前方法不为空, 则必须在 DocView 类中
-        if (targetMethod != null && !DocViewUtils.isDocViewClass(targetClass)) {
-            presentation.setEnabledAndVisible(false);
-            return;
+        // 5. 业务逻辑判断
+        boolean isDocView = DocViewUtils.isDocViewClass(targetClass);
 
-
-        }
-
-        // 方法为空, 但是在 DocView 类中,说明不是 entity 实体类
-        if (targetMethod == null && DocViewUtils.isDocViewClass(targetClass)) {
+        // 场景 A: 光标在方法上，但该类不是 DocView 类 -> 隐藏
+        if (targetMethod != null && !isDocView) {
             presentation.setEnabledAndVisible(false);
             return;
         }
 
+        // 场景 B: 光标不在方法上 (在类上)，且是 DocView 类 (说明不是 Entity) -> 隐藏
+        // *注：这里保留了你原始逻辑的意图，即 DocView 类必须选中方法才显示？
+        // 如果你的意图是 "在 DocView 类中但没选中方法时隐藏"，则逻辑如下：
+        if (targetMethod == null && isDocView) {
+            presentation.setEnabledAndVisible(false);
+            return;
+        }
 
+        // 通过所有检查
         presentation.setEnabledAndVisible(true);
     }
 }

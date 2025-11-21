@@ -130,6 +130,9 @@ public class ClassGenerateDialogWrapper extends DialogWrapper {
             upload2YApi(modelDTO);
             ToastNotification toastNotification = new ToastNotification(modelDTO.getPathName());
             toastNotification.notify(project);
+        }else{
+            ToastModelNotification toastNotification = new ToastModelNotification(modelDTO.getPathName()+"模块的相关代码已生成！");
+            toastNotification.notify(project);
         }
     }
 

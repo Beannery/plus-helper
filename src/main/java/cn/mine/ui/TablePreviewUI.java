@@ -105,19 +105,32 @@ public class TablePreviewUI {
         model.addRows(dbTables);
     }
 
+/**
+ * Refreshes the generation configuration settings based on user input in the UI.
+ * This method updates the GenerateConfig object with values from various UI components
+ * and saves the updated configuration back to the project settings.
+ *
+ * @param project The current project instance to which the settings belong
+ */
     public void refreshGenerateConfig(Project project) {
+        // Get the instance of PlusTemplatesSettings for the current project
         PlusTemplatesSettings plusTemplatesSettings = PlusTemplatesSettings.getInstance(project);
+        // Retrieve the current GenerateConfig object from the settings
         GenerateConfig generateConfig = plusTemplatesSettings.getGenerateConfigs();
-        generateConfig.setApiPrefix(apiPrefix.getText());
-        generateConfig.setEntityPath(entityPath.getText());
-        generateConfig.setMapperPath(mapperPath.getText());
-        generateConfig.setServicePath(servicePath.getText());
-        generateConfig.setControllerPath(controllerPath.getText());
-        generateConfig.setCreateController(createController.isSelected());
-        generateConfig.setCreateEntity(createEntity.isSelected());
-        generateConfig.setYApiProjectId(yApiProjectId.getText());
-        generateConfig.setYApiToken(yApiToken.getText());
-        generateConfig.setYApiCheck(yApiCheck.isSelected());
+
+
+        // Update the configuration with values from UI components
+        generateConfig.setApiPrefix(apiPrefix.getText());               // Set API prefix from text field
+        generateConfig.setEntityPath(entityPath.getText());            // Set entity path from text field
+        generateConfig.setMapperPath(mapperPath.getText());             // Set mapper path from text field
+        generateConfig.setServicePath(servicePath.getText());           // Set service path from text field
+        generateConfig.setControllerPath(controllerPath.getText());     // Set controller path from text field
+        generateConfig.setCreateController(createController.isSelected());  // Set whether to create controller (checkbox)
+        generateConfig.setCreateEntity(createEntity.isSelected());        // Set whether to create entity (checkbox)
+        generateConfig.setYApiProjectId(yApiProjectId.getText());        // Set YApi project ID from text field
+        generateConfig.setYApiToken(yApiToken.getText());               // Set YApi token from text field
+        generateConfig.setYApiCheck(yApiCheck.isSelected());             // Set whether to check with YApi (checkbox)
+        // Save the updated configuration back to the project settings
         plusTemplatesSettings.setGenerateConfigs(generateConfig);
     }
 
